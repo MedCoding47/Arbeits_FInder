@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arbeits Finder</title>
+<meta name="claude:search" content="A dark-themed daily job board for two job seekers: one heading toward DevOps and Linux administration, one a car mechatronics technician. Each day's new openings are split into apply-by-email and apply-online lists, with links, Gmail drafts, a document checklist per offer and a remote-jobs tab. Near-black layout with a lime accent, pill tabs and rounded job cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0d0d;--ink:#f4f4f2;--mute:#9a9a96;--line:#262626;--card:#161616;--card2:#1d1d1d;
+--red:#ff5a4e;--blue:#5b8cff;--amber:#ffc53d;--green:#3ddc84;--acc:#c8ff3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header{padding:18px 0 0;background:radial-gradient(900px 380px at 80% -10%,rgba(200,255,61,.14),transparent 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.logo svg{width:34px;height:34px}
+.hero{padding:44px 0 28px;text-align:center}
+h1{font-weight:800;font-size:clamp(34px,6vw,58px);line-height:1.05;margin:0 auto 12px;max-width:16ch}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{color:var(--mute);margin:0 auto 6px;max-width:60ch;font-size:18px}
+.langs{color:var(--mute);font-size:15px;margin:10px 0 0}
+.bar{display:flex;gap:8px;align-items:center;justify-content:center;margin:22px 0 18px}
+select,button{font:inherit;font-size:16px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 18px;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+nav{display:flex;gap:6px;justify-content:center;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%;margin:0 auto;overflow-x:auto}
+nav button{border:0;background:none;font-weight:700;color:var(--mute)}
+nav button[aria-selected=true]{background:var(--acc);color:#0d0d0d}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:30px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.stat b{display:block;font-size:38px;font-weight:800;line-height:1;color:var(--c)}
+.stat span{color:var(--mute);font-size:14px}
+h2{font-size:26px;font-weight:800;margin:34px 0 4px;display:flex;align-items:center;gap:10px}
+h2 i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block;box-shadow:0 0 14px var(--c)}
+.hint{color:var(--mute);margin:0 0 14px;font-size:15px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:14px}
+.job{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:6px;transition:border-color .2s,transform .2s}
+.job:hover{border-color:var(--c);transform:translateY(-2px)}
+.job.done{opacity:.45}
+.job h3{margin:0;font-size:19px;line-height:1.25}
+.co{font-weight:600;color:var(--c)}
+.meta{color:var(--mute);font-size:14px}
+.fit{display:inline-block;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;color:#0d0d0d;margin-right:6px}
+.Gut{background:var(--green)}.OK{background:var(--amber)}.Schwer{background:var(--red)}
+.why{margin:2px 0;font-size:15px}.gap{font-size:14px;color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.go{background:var(--acc);color:#0d0d0d;border:0}
+.sec{border:1px solid var(--line);color:var(--ink);background:none}
+.mail{font-size:14px;overflow-wrap:anywhere}
+details{font-size:15px;margin-top:4px;background:#111;border:1px solid var(--line);border-radius:14px;padding:8px 12px}summary{cursor:pointer;font-weight:700;min-height:32px;color:var(--acc)}
+details ul{margin:6px 0 0;padding-left:20px}
+.empty{color:var(--mute);border:1px dashed var(--line);border-radius:18px;padding:18px}
+.boards a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--acc);font-weight:600}
+footer{color:var(--mute);font-size:14px;padding:40px 16px;text-align:center}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="top"><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="#c8ff3d" stroke-width="4"/><path d="M25 25l10 10" stroke="#c8ff3d" stroke-width="4" stroke-linecap="round"/><path d="M12 17h10M17 12v10" stroke="#f4f4f2" stroke-width="3" stroke-linecap="round"/></svg>Arbeits Finder</div>
+<span class="meta" id="upd"></span></div>
+<div class="hero">
+<h1>Jeden Morgen <em>neue Jobs</em>, bereit zum Bewerben</h1>
+<p class="sub">Für Mohamed (DevOps, Cloud, Linux) und Badr (Kfz-Mechatroniker). Deutschland, Europa, Marokko. Kein Helpdesk.</p>
+<p class="langs">Des offres fraîches chaque matin · كل صباح وظائف جديدة</p>
+<div class="bar"><label for="day" class="meta">Tag</label><select id="day"></select></div>
+<nav role="tablist">
+<button role="tab" id="t-mohamed" style="--c:var(--blue)">Mohamed</button>
+<button role="tab" id="t-badr" style="--c:var(--red)">Badr</button>
+<button role="tab" id="t-remote" style="--c:var(--green)">Remote</button>
+</nav></div>
+</div></header>
+<main class="wrap" id="main"><p class="hint">Lade Stellen …</p></main>
+<footer class="wrap">"Beworben" wird nur in diesem Browser gespeichert. Daten werden jeden Morgen neu erstellt.</footer>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return{}}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let days=[],remote=null,tab=(location.hash||'#mohamed').slice(1),done=store.get('jobs-done');
+const main=document.getElementById('main'),daySel=document.getElementById('day');
+const id=j=>(j.company+'|'+j.title).toLowerCase();
+const fitOrder={Gut:0,OK:1,Schwer:2};
+
+function card(j,c,how){
+  const isDone=done[id(j)];
+  let acts='';
+  if(how==='email'){
+    if(j.draft)acts+=`<a class="go" href="${esc(j.draft)}" target="_blank" rel="noopener">Entwurf in Gmail öffnen</a>`;
+    acts+=`<a class="sec" href="mailto:${esc(j.email)}">E-Mail schreiben</a>`;
+  }else acts+=`<a class="go" href="${esc(j.link||j.ad_url)}" target="_blank" rel="noopener">Online bewerben</a>`;
+  if(j.ad_url&&j.ad_url!==j.link)acts+=`<a class="sec" href="${esc(j.ad_url)}" target="_blank" rel="noopener">Anzeige</a>`;
+  acts+=`<button class="sec" data-done="${esc(id(j))}">${isDone?'✓ Beworben':'Als beworben markieren'}</button>`;
+  const docs=j.docs?`<details${c==='var(--red)'?' open':''}><summary>Unterlagen für diese Stelle</summary><ul>${j.docs.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></details>`:'';
+  return `<article class="job${isDone?' done':''}" style="--c:${c}">
+  <div><span class="fit ${esc(j.fit)}">${esc(j.fit)}</span><span class="meta">${esc(j.type)} · ${esc(j.country)}, ${esc(j.city)}</span></div>
+  <h3>${esc(j.title)}</h3><div class="co">${esc(j.company)}</div>
+  <p class="why">${esc(j.why)}</p>
+  ${j.gaps?`<p class="gap">Achtung: ${esc(j.gaps)}</p>`:''}
+  <p class="meta">Deutsch: ${esc(j.german||'–')}${j.contact?' · Kontakt: '+esc(j.contact):''}${j.posted?' · Online seit '+esc(j.posted):''}</p>
+  ${how==='email'?`<p class="mail">An: ${esc(j.email)}</p>`:''}
+  ${j.note?`<p class="gap">${esc(j.note)}</p>`:''}
+  ${docs}<div class="acts">${acts}</div></article>`;
+}
+function section(title,hint,jobs,c,how){
+  jobs=[...jobs].sort((a,b)=>(fitOrder[a.fit]??9)-(fitOrder[b.fit]??9));
+  return `<h2 style="--c:${c}"><i></i>${title} (${jobs.length})</h2><p class="hint">${hint}</p>`+
+   (jobs.length?`<div class="list">${jobs.map(j=>card(j,c,how)).join('')}</div>`:`<p class="empty">Heute nichts Neues in dieser Liste.</p>`);
+}
+function person(p,c){
+  const d=days.find(x=>x.date===daySel.value);if(!d)return'';
+  const js=d.jobs.filter(j=>j.person===p),em=js.filter(j=>j.apply==='email'),po=js.filter(j=>j.apply==='portal');
+  const gut=js.filter(j=>j.fit==='Gut').length,left=js.filter(j=>!done[id(j)]).length;
+  return `<div class="stats">
+   <div class="stat" style="--c:${c}"><b>${js.length}</b><span>neue Stellen</span></div>
+   <div class="stat" style="--c:var(--amber)"><b>${em.length}</b><span>per E-Mail</span></div>
+   <div class="stat" style="--c:var(--blue)"><b>${po.length}</b><span>Online-Portal</span></div>
+   <div class="stat" style="--c:var(--green)"><b>${gut}</b><span>passen gut</span></div>
+   <div class="stat" style="--c:var(--mute)"><b>${left}</b><span>noch offen</span></div></div>`+
+   section('Per E-Mail',p==='Mohamed'?'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.':'Unterlagen-Liste pro Stelle unten aufklappen. Bewerbung von Badrs E-Mail-Adresse senden.',em,'var(--amber)','email')+
+   section('Online-Portal','Link öffnen und dort bewerben. Lebenslauf und Anschreiben hochladen.',po,c,'portal');
+}
+function remoteView(){
+  if(!remote)return '<p class="empty">Keine Remote-Daten.</p>';
+  return `<h2 style="--c:var(--green)"><i></i>Remote-Jobs für Mohamed (${remote.offers.length})</h2><p class="hint">${esc(remote.note)} Stand ${esc(remote.date)}.</p>
+  <div class="list">${remote.offers.map(o=>`<article class="job" style="--c:var(--green)">
+   <div><span class="fit ${esc(o.fit)}">${esc(o.fit)}</span><span class="meta">${esc(o.type)} · ${esc(o.where)}</span></div>
+   <h3>${esc(o.title)}</h3><div class="co">${esc(o.company)}</div><p class="why">${esc(o.why)}</p>
+   ${o.gaps?`<p class="gap">Achtung: ${esc(o.gaps)}</p>`:''}
+   <p class="meta">${o.pay?esc(o.pay)+' · ':''}${o.deadline?'Bewerben bis '+esc(o.deadline):''}</p>
+   <div class="acts"><a class="go" href="${esc(o.link)}" target="_blank" rel="noopener">Online bewerben</a></div></article>`).join('')}</div>
+  <h2 style="--c:var(--green)"><i></i>Jobbörsen zum Selbersuchen</h2><div class="boards">${remote.boards.map(b=>`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a>`).join('')}</div>`;
+}
+function render(){
+  for(const t of ['mohamed','badr','remote'])document.getElementById('t-'+t).setAttribute('aria-selected',t===tab);
+  daySel.parentElement.style.visibility=tab==='remote'?'hidden':'visible';
+  main.innerHTML=tab==='badr'?person('Badr','var(--red)'):tab==='remote'?remoteView():person('Mohamed','var(--blue)');
+}
+for(const t of ['mohamed','badr','remote'])document.getElementById('t-'+t).addEventListener('click',()=>{tab=t;history.replaceState(null,'','#'+t);render()});
+addEventListener('hashchange',()=>{tab=location.hash.slice(1)||'mohamed';render()});
+daySel.addEventListener('change',render);
+main.addEventListener('click',e=>{const b=e.target.closest('[data-done]');if(!b)return;const k=b.dataset.done;done[k]=!done[k];if(!done[k])delete done[k];store.set('jobs-done',done);render()});
+Promise.all([fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null)]).then(([d,r])=>{
+  days=d;remote=r;document.getElementById('upd').textContent=days[0]?'Stand: '+days[0].date:'';daySel.innerHTML=days.map(x=>`<option value="${esc(x.date)}">${esc(new Date(x.date+'T12:00:00').toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}))}</option>`).join('');render();
+}).catch(()=>{main.innerHTML='<p class="empty">Daten konnten nicht geladen werden.</p>'});
+}
+</script>
+</body>
+</html>
