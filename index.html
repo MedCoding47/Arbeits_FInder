@@ -89,7 +89,9 @@ function card(j,c,how){
   let acts='';
   if(how==='email'){
     if(j.draft)acts+=`<a class="go" href="${esc(j.draft)}" target="_blank" rel="noopener">Entwurf in Gmail öffnen</a>`;
-    acts+=`<a class="sec" href="mailto:${esc(j.email)}">E-Mail schreiben</a>`;
+    const mt='mailto:'+encodeURIComponent(j.email)+(j.body?'?subject='+encodeURIComponent(j.subject)+'&body='+encodeURIComponent(j.body):'');
+    acts+=`<a class="${j.draft?'sec':'go'}" href="${esc(mt)}">${j.body?'E-Mail mit Text öffnen':'E-Mail schreiben'}</a>`;
+    if(j.body)acts+=`<button class="sec" data-copy="${esc(id(j))}">Text kopieren</button>`;
   }else acts+=`<a class="go" href="${esc(j.link||j.ad_url)}" target="_blank" rel="noopener">Online bewerben</a>`;
   if(j.ad_url&&j.ad_url!==j.link)acts+=`<a class="sec" href="${esc(j.ad_url)}" target="_blank" rel="noopener">Anzeige</a>`;
   acts+=`<button class="sec" data-done="${esc(id(j))}">${isDone?'✓ Beworben':'Als beworben markieren'}</button>`;
@@ -119,7 +121,7 @@ function person(p,c){
    <div class="stat" style="--c:var(--blue)"><b>${po.length}</b><span>Online-Portal</span></div>
    <div class="stat" style="--c:var(--green)"><b>${gut}</b><span>passen gut</span></div>
    <div class="stat" style="--c:var(--mute)"><b>${left}</b><span>noch offen</span></div></div>`+
-   section('Per E-Mail',p==='Mohamed'?'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.':'Unterlagen-Liste pro Stelle unten aufklappen. Bewerbung von Badrs E-Mail-Adresse senden.',em,'var(--amber)','email')+
+   section('Per E-Mail',p==='Mohamed'?'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.':'Anschreiben ist fertig: "E-Mail mit Text öffnen" drücken, Lebenslauf und Unterlagen (PDF) anhängen, senden. Liste der Unterlagen pro Stelle unten.',em,'var(--amber)','email')+
    section('Online-Portal','Link öffnen und dort bewerben. Lebenslauf und Anschreiben hochladen.',po,c,'portal');
 }
 function remoteView(){
@@ -141,7 +143,7 @@ function render(){
 for(const t of ['mohamed','badr','remote'])document.getElementById('t-'+t).addEventListener('click',()=>{tab=t;history.replaceState(null,'','#'+t);render()});
 addEventListener('hashchange',()=>{tab=location.hash.slice(1)||'mohamed';render()});
 daySel.addEventListener('change',render);
-main.addEventListener('click',e=>{const b=e.target.closest('[data-done]');if(!b)return;const k=b.dataset.done;done[k]=!done[k];if(!done[k])delete done[k];store.set('jobs-done',done);render()});
+main.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c){const d=days.find(x=>x.date===daySel.value),j=d&&d.jobs.find(x=>id(x)===c.dataset.copy);if(j)navigator.clipboard.writeText(j.subject+'\n\n'+j.body).then(()=>{c.textContent='✓ Kopiert'},()=>{c.textContent='Kopieren nicht möglich'});return}const b=e.target.closest('[data-done]');if(!b)return;const k=b.dataset.done;done[k]=!done[k];if(!done[k])delete done[k];store.set('jobs-done',done);render()});
 Promise.all([fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null)]).then(([d,r])=>{
   days=d;remote=r;document.getElementById('upd').textContent=days[0]?'Stand: '+days[0].date:'';daySel.innerHTML=days.map(x=>`<option value="${esc(x.date)}">${esc(new Date(x.date+'T12:00:00').toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}))}</option>`).join('');render();
 }).catch(()=>{main.innerHTML='<p class="empty">Daten konnten nicht geladen werden.</p>'});
