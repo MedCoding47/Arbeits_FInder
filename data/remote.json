@@ -1,11 +1,50 @@
-{"date":"2026-12-13","note":"Remote junior DevOps jobs open to Morocco are rare. These are the real options found today; the boards below are worth checking yourself.",
-"offers":[
-{"title":"Linux Ubuntu 24.04 Specialist – AI Trainer","company":"Mercor","where":"Remote, ~108 countries (check Morocco on the form)","type":"Freelance","fit":"OK","pay":"$60–70/h","why":"Pure Linux work, paid per hour, can run beside your job","gaps":"Contract only, not a DevOps career step","link":"https://himalayas.app/companies/mercor/jobs/linux-ubuntu-24-04-specialist-ai-trainer","posted":"2026-12","deadline":"2027-01-30"},
-{"title":"Site Reliability Engineer (and other ops roles)","company":"Canonical (Ubuntu)","where":"Remote worldwide","type":"Job","fit":"Schwer","pay":"","why":"Canonical hires home-based Linux engineers in every country, including Morocco","gaps":"Mid-level; long written application with many questions","link":"https://canonical.com/careers","posted":"","deadline":""}
-],
-"boards":[
-{"name":"Himalayas – remote DevOps open to Morocco","url":"https://himalayas.app/jobs/countries/morocco/devops"},
-{"name":"Himalayas – remote Linux open to Morocco","url":"https://himalayas.app/jobs/countries/morocco/linux"},
-{"name":"Remotive – DevOps / Sysadmin","url":"https://remotive.com/remote-jobs/devops"},
-{"name":"Remote Rocketship – Junior Cloud Engineer","url":"https://www.remoterocketship.com/jobs/junior-cloud-engineer/"}
-]}
+{
+ "date": "2026-12-14",
+ "note": "Remote junior DevOps jobs open to Morocco are still rare. Checked Himalayas on 14 Dec: the Linux roles open to Morocco are mid/senior or already closed (Canonical Associate Linux Support closed 19 Nov; SecurityBridge needs 3+ years).",
+ "offers": [
+  {
+   "title": "Linux Ubuntu 24.04 Specialist – AI Trainer",
+   "company": "Mercor",
+   "where": "Remote, ~108 countries (check Morocco on the form)",
+   "type": "Freelance",
+   "fit": "OK",
+   "pay": "$60–70/h",
+   "why": "Pure Linux work, paid per hour, can run beside your job",
+   "gaps": "Contract only, not a DevOps career step",
+   "link": "https://himalayas.app/companies/mercor/jobs/linux-ubuntu-24-04-specialist-ai-trainer",
+   "posted": "2026-12",
+   "deadline": "2027-01-30"
+  },
+  {
+   "title": "Site Reliability Engineer (and other ops roles)",
+   "company": "Canonical (Ubuntu)",
+   "where": "Remote worldwide",
+   "type": "Job",
+   "fit": "Schwer",
+   "pay": "",
+   "why": "Canonical hires home-based Linux engineers in every country, including Morocco",
+   "gaps": "Mid-level; long written application with many questions",
+   "link": "https://canonical.com/careers",
+   "posted": "",
+   "deadline": ""
+  }
+ ],
+ "boards": [
+  {
+   "name": "Himalayas – remote DevOps open to Morocco",
+   "url": "https://himalayas.app/jobs/countries/morocco/devops"
+  },
+  {
+   "name": "Himalayas – remote Linux open to Morocco",
+   "url": "https://himalayas.app/jobs/countries/morocco/linux"
+  },
+  {
+   "name": "Remotive – DevOps / Sysadmin",
+   "url": "https://remotive.com/remote-jobs/devops"
+  },
+  {
+   "name": "Remote Rocketship – Junior Cloud Engineer",
+   "url": "https://www.remoterocketship.com/jobs/junior-cloud-engineer/"
+  }
+ ]
+}
