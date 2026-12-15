@@ -181,6 +181,56 @@
      "Ort passt",
      "Verlangt 2 Jahre"
     ]
+   },
+   {
+    "person": "Mohamed",
+    "apply": "email",
+    "country": "Deutschland",
+    "city": "Brühl (Köln/Bonn)",
+    "company": "DEVCON GmbH",
+    "title": "Systemadministrator (m/w/d) – Windows Server, IIS, SQL Server, Azure",
+    "type": "Job",
+    "fit": "Gut",
+    "german": "gute Deutschkenntnisse",
+    "why": "Genau deine Involys-Arbeit: Windows Server, IIS und SQL Server betreiben, Kundeninstallationen, Deployment automatisieren, dazu Azure",
+    "gaps": "'Fundierte Berufserfahrung' verlangt; Wohnort im Raum Köln/Bonn erwartet, in der Probezeit täglich vor Ort",
+    "contact": "",
+    "email": "job@devcon.de",
+    "link": "mailto:job@devcon.de",
+    "ad_url": "https://de.indeed.com/viewjob?jk=3f32eeda5868cd2d",
+    "posted": "2026-12-15",
+    "note": "Per E-Mail: Lebenslauf und kurze Zusammenfassung deiner Admin-Erfahrung",
+    "score": 97,
+    "match": [
+     "Skills: windows server, iis, sql server, server, azure",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "apply": "portal",
+    "country": "Marokko",
+    "city": "Casablanca",
+    "company": "GSM Al Maghrib",
+    "title": "Ingénieur Système Junior",
+    "type": "Job",
+    "fit": "OK",
+    "german": "Französisch",
+    "why": "Windows Server und Linux, Backup, Docker, PowerShell/Bash, Monitoring – 0 bis 3 Jahre",
+    "gaps": "Bac+3 bis Bac+5 verlangt; enthält auch Support Niveau 1-2; Gehalt unbekannt – nur wenn besser als Involys",
+    "contact": "",
+    "email": "",
+    "link": "https://www.rekrute.com/offre-emploi-ingenieur-systeme-junior-recrutement-gsm-al-maghrib-casablanca-188228.html",
+    "ad_url": "https://www.rekrute.com/offre-emploi-ingenieur-systeme-junior-recrutement-gsm-al-maghrib-casablanca-188228.html",
+    "posted": "2026-11-04",
+    "note": "Über ReKrute 'Envoyer mon CV au recruteur'",
+    "score": 67,
+    "match": [
+     "Skills: linux, docker, windows server, powershell, server, backup",
+     "Ort passt",
+     "Sprache/Abschluss hoch"
+    ]
    }
   ]
  },
