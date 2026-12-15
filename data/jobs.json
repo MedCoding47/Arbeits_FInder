@@ -1,5 +1,133 @@
 [
  {
+  "date": "2026-12-15",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "type": "Job",
+    "contact": "",
+    "email": "info@oktron-it.de",
+    "posted": "2026-12-14",
+    "apply": "email",
+    "city": "Erbach (Donau)",
+    "company": "Oktron IT GmbH",
+    "title": "Fachinformatiker Systemintegration – IT-Infrastrukturprojekte (m/w/d)",
+    "fit": "OK",
+    "german": "nicht angegeben",
+    "why": "Server, Storage, Netzwerk, AD/Exchange-Projekte – kein Helpdesk",
+    "gaps": "Abgeschlossene FISI-Ausbildung oder Studium gefordert; Exchange/Storage-Erfahrung",
+    "link": "mailto:info@oktron-it.de",
+    "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1209024696-S",
+    "note": "Per E-Mail mit Lebenslauf und Zeugnissen"
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "contact": "Sandra Dörr",
+    "email": "sandra.doerr@hedinautomotive.de",
+    "posted": "2026-12-15",
+    "apply": "email",
+    "city": "Bautzen",
+    "company": "Hedin Automotive Germany",
+    "title": "Ausbildung Kfz-Mechatroniker Nutzfahrzeugtechnik (m/w/d)",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "Nfz-Ausbildung – passt zu Mercedes-Nfz-Praktikum und ALSA Bus",
+    "gaps": "Starttermin nicht angegeben",
+    "link": "https://de.indeed.com/viewjob?jk=b232561005597c4e",
+    "ad_url": "https://de.indeed.com/viewjob?jk=b232561005597c4e",
+    "note": "Auch online über Indeed ('Weiter zur Bewerbung') möglich",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Hedin Automotive Germany",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "contact": "",
+    "email": "",
+    "posted": "2026-12-14",
+    "apply": "portal",
+    "city": "Bonn / Dortmund / Essen / Stuttgart",
+    "company": "BMW AG Niederlassung",
+    "title": "Azubi Kfz-Mechatroniker System- und Hochvolttechnik (w/m/x), ab 01.09.2027",
+    "fit": "OK",
+    "german": "gute Deutschkenntnisse",
+    "why": "Große Marke, 4 Städte zur Auswahl, Hochvolt/E-Auto",
+    "gaps": "Gutes Deutsch gefordert; Schulabschluss-Anerkennung beilegen",
+    "link": "https://www.bmw.de",
+    "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-12462-1625899-1-S",
+    "note": "Über das BMW-Karriereportal bewerben (Bewerberhotline +49 89 38217001)",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an BMW AG Niederlassung",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "contact": "Wolfgang Briechle",
+    "email": "",
+    "posted": "2026-12-15",
+    "apply": "portal",
+    "city": "Memmingen",
+    "company": "Eder GmbH (Autohaus Fischer Memmingen)",
+    "title": "Ausbildung Kfz-Mechatroniker (m/w/d), Start 01.09.2027",
+    "fit": "OK",
+    "german": "nicht angegeben",
+    "why": "Start 2027, qualifizierender Mittelschulabschluss reicht",
+    "gaps": "",
+    "link": "https://de.indeed.com/viewjob?jk=5ae7dd6878f73955",
+    "ad_url": "https://de.indeed.com/viewjob?jk=5ae7dd6878f73955",
+    "note": "Online über Indeed ('Weiter zur Bewerbung')",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Eder GmbH (Autohaus Fischer Memmingen)",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "contact": "Maren Courtin-Robra",
+    "email": "",
+    "posted": "2026-12-15",
+    "apply": "portal",
+    "city": "Mannheim",
+    "company": "Courtin GmbH & Co. KG",
+    "title": "Auszubildender Kfz-Mechatroniker (m/w/d)",
+    "fit": "OK",
+    "german": "nicht angegeben",
+    "why": "Realschul- oder guter Hauptschulabschluss reicht",
+    "gaps": "Start 'nächstmöglich' – nach Start 2027 fragen; keine E-Mail in der Anzeige",
+    "link": "https://de.indeed.com/viewjob?jk=4e8f158f27f6c36b",
+    "ad_url": "https://de.indeed.com/viewjob?jk=4e8f158f27f6c36b",
+    "note": "Über Indeed bewerben; Telefon +49 621 3365110",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Courtin GmbH & Co. KG",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "jobs": [
    {
