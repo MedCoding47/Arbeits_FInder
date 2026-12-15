@@ -1,0 +1,37 @@
+{
+ "lang": "de",
+ "owner": "mohamed",
+ "title": "Arbeits Finder",
+ "subtitle": "Für Mohamed (Server, DevOps, Cloud) und Badr (Kfz-Mechatroniker). Deutschland, Europa, Marokko, Golf. Kein Helpdesk.",
+ "tabs": [
+  {
+   "key": "mohamed",
+   "label": "Mohamed",
+   "person": "Mohamed",
+   "color": "var(--blue)",
+   "kind": "jobs"
+  },
+  {
+   "key": "badr",
+   "label": "Badr",
+   "person": "Badr",
+   "color": "var(--red)",
+   "kind": "jobs"
+  },
+  {
+   "key": "remote",
+   "label": "Remote",
+   "kind": "remote"
+  },
+  {
+   "key": "liste",
+   "label": "Meine Liste",
+   "kind": "mine"
+  },
+  {
+   "key": "profil",
+   "label": "Profil",
+   "kind": "profile"
+  }
+ ]
+}

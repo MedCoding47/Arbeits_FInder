@@ -55,98 +55,179 @@ details ul{margin:6px 0 0;padding-left:20px}
 .empty{color:var(--mute);border:1px dashed var(--line);border-radius:18px;padding:18px}
 .boards a{display:block;padding:12px 0;border-bottom:1px solid var(--line);color:var(--acc);font-weight:600}
 footer{color:var(--mute);font-size:14px;padding:40px 16px;text-align:center}
+.chip{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.av{width:34px;height:34px;border-radius:50%;background:var(--acc);color:#0d0d0d;font-weight:800;display:grid;place-items:center;font-size:14px}
+.score{display:inline-block;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;border:1px solid var(--c);color:var(--ink);margin-right:6px}
+.match{font-size:13px;color:var(--mute);margin:0}
+.st{min-height:44px;border-radius:999px;font-size:15px;padding:0 12px}
+.prof{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin:20px 0}
+.prof h3{margin:0 0 6px}.prof ul{margin:6px 0 0;padding-left:20px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.tags span{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <div class="top"><div class="logo"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="17" r="11" fill="none" stroke="#c8ff3d" stroke-width="4"/><path d="M25 25l10 10" stroke="#c8ff3d" stroke-width="4" stroke-linecap="round"/><path d="M12 17h10M17 12v10" stroke="#f4f4f2" stroke-width="3" stroke-linecap="round"/></svg>Arbeits Finder</div>
-<span class="meta" id="upd"></span></div>
+<div class="chip"><span id="upd"></span><span id="who"></span></div></div>
 <div class="hero">
-<h1>Jeden Morgen <em>neue Jobs</em>, bereit zum Bewerben</h1>
-<p class="sub">Für Mohamed (DevOps, Cloud, Linux) und Badr (Kfz-Mechatroniker). Deutschland, Europa, Marokko. Kein Helpdesk.</p>
-<p class="langs">Des offres fraîches chaque matin · كل صباح وظائف جديدة</p>
-<div class="bar"><label for="day" class="meta">Tag</label><select id="day"></select></div>
-<nav role="tablist">
-<button role="tab" id="t-mohamed" style="--c:var(--blue)">Mohamed</button>
-<button role="tab" id="t-badr" style="--c:var(--red)">Badr</button>
-<button role="tab" id="t-remote" style="--c:var(--green)">Remote</button>
-</nav></div>
+<h1 id="h1"></h1>
+<p class="sub" id="subt"></p>
+<p class="langs">Des offres fraîches chaque jour · كل يوم وظائف جديدة</p>
+<div class="bar"><label for="day" class="meta" id="daylbl"></label><select id="day"></select></div>
+<nav role="tablist" id="tabs"></nav></div>
 </div></header>
-<main class="wrap" id="main"><p class="hint">Lade Stellen …</p></main>
-<footer class="wrap">"Beworben" wird nur in diesem Browser gespeichert. Daten werden jeden Morgen neu erstellt.</footer>
+<main class="wrap" id="main"><p class="hint">…</p></main>
+<footer class="wrap" id="foot"></footer>
 <script>
 {
+const T={de:{h1:'Jeden Tag <em>neue Jobs</em>, bereit zum Bewerben',day:'Tag',load:'Lade Stellen …',fail:'Daten konnten nicht geladen werden.',newj:'neue Stellen',mail:'per E-Mail',portal:'Online-Portal',good:'passen gut',open:'noch offen',
+ secMail:'Per E-Mail',secPortal:'Online-Portal',hintPortal:'Link öffnen und dort bewerben. Lebenslauf und Anschreiben hochladen.',hintMailOwn:'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.',
+ hintMailBadr:'Anschreiben ist fertig: "E-Mail mit Text öffnen" drücken, Lebenslauf und Unterlagen (PDF) anhängen, senden. Liste der Unterlagen pro Stelle unten.',
+ empty:'Heute nichts Neues in dieser Liste.',draft:'Entwurf in Gmail öffnen',mailText:'E-Mail mit Text öffnen',mailWrite:'E-Mail schreiben',copy:'Text kopieren',copied:'✓ Kopiert',nocopy:'Kopieren nicht möglich',apply:'Online bewerben',ad:'Anzeige',
+ to:'An: ',warn:'Achtung: ',lang:'Deutsch: ',contact:' · Kontakt: ',since:' · Online seit ',docs:'Unterlagen für diese Stelle',status:'Status',
+ S:{'':'– Status –',saved:'Gemerkt',applied:'Beworben',interview:'Gespräch',rejected:'Absage',offer:'Zusage'},score:'Passt',
+ mine:'Meine Bewerbungen und gemerkten Stellen',mineEmpty:'Noch nichts gemerkt oder beworben. Setze den Status bei einer Stelle.',hist:'Verlauf der Suche',histDay:'Tag',histJobs:'Stellen',
+ col:{job:'Stelle',st:'Status',date:'Datum'},remoteH:'Remote-Jobs für Mohamed',boards:'Jobbörsen zum Selbersuchen',until:'Bewerben bis ',noRemote:'Keine Remote-Daten.',asOf:' Stand ',
+ privOn:'Deine Status sind privat in deinem Claude-Konto gespeichert. Niemand sonst sieht sie.',privOff:'Status werden nur in diesem Browser gespeichert (nicht angemeldet).',
+ profH:'Profil',exp:'Erfahrung',skills:'Kenntnisse',langs:'Sprachen',search:'Suchprofil',titles:'Zielberufe',locs:'Orte',excl:'Ausgeschlossen',edu:'Ausbildung',acct:'Angemeldet mit deinem Claude-Konto. Abmelden oder Konto wechseln geht in Claude selbst.'},
+fr:{h1:'Chaque jour de <em>nouvelles offres</em>, prêtes à postuler',day:'Jour',load:'Chargement des offres …',fail:'Impossible de charger les données.',newj:'nouvelles offres',mail:'par e-mail',portal:'en ligne',good:'très adaptées',open:'à traiter',
+ secMail:'Par e-mail',secPortal:'Candidature en ligne',hintPortal:'Ouvrir le lien et postuler sur le site. Joindre le CV.',hintMailOwn:'Le brouillon avec la lettre et le CV est déjà dans ton Gmail. Ouvrir, vérifier, envoyer.',hintMailBadr:'',
+ empty:'Rien de nouveau dans cette liste aujourd\'hui.',draft:'Ouvrir le brouillon Gmail',mailText:'Ouvrir l\'e-mail avec le texte',mailWrite:'Écrire un e-mail',copy:'Copier le texte',copied:'✓ Copié',nocopy:'Copie impossible',apply:'Postuler en ligne',ad:'Annonce',
+ to:'À : ',warn:'Attention : ',lang:'Expérience : ',contact:' · Contact : ',since:' · Publiée ',docs:'Documents',status:'Statut',
+ S:{'':'– Statut –',saved:'Sauvegardée',applied:'Postulé',interview:'Entretien',rejected:'Refus',offer:'Offre reçue'},score:'Score',
+ mine:'Mes candidatures et offres sauvegardées',mineEmpty:'Rien encore. Choisis un statut sur une offre pour la retrouver ici.',hist:'Historique des recherches',histDay:'Jour',histJobs:'Offres',
+ col:{job:'Offre',st:'Statut',date:'Date'},remoteH:'Remote',boards:'Sites d\'emploi',until:'Postuler avant le ',noRemote:'Pas de données remote.',asOf:' Mis à jour ',
+ privOn:'Tes statuts sont enregistrés en privé dans ton compte Claude. Personne d\'autre ne les voit.',privOff:'Statuts enregistrés seulement dans ce navigateur (non connecté).',
+ profH:'Profil',exp:'Expérience',skills:'Compétences',langs:'Langues',search:'Recherche',titles:'Postes visés',locs:'Lieux',excl:'Exclu',edu:'Formation',acct:'Connecté avec ton compte Claude. La déconnexion et le changement de compte se font dans Claude.'}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const safe=u=>/^(https:|mailto:)/i.test(String(u||''))?u:'#';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return{}}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let days=[],remote=null,tab=(location.hash||'#mohamed').slice(1),done=store.get('jobs-done');
+let cfg=null,L=T.de,days=[],remote=null,prof=null,tab=location.hash.slice(1),st={},db=null,uid=null;
 const main=document.getElementById('main'),daySel=document.getElementById('day');
 const id=j=>(j.company+'|'+j.title).toLowerCase();
+const docId=k=>k.replace(/[^a-z0-9]+/g,'-').slice(0,120);
 const fitOrder={Gut:0,OK:1,Schwer:2};
+const local=()=>{const d=store.get('jobs-done'),s=store.get('jobs-status');for(const k in d)if(!s[k])s[k]={status:'applied'};return s};
 
 function card(j,c,how){
-  const isDone=done[id(j)];
+  const s=(st[id(j)]||{}).status||'';
   let acts='';
   if(how==='email'){
-    if(j.draft)acts+=`<a class="go" href="${esc(j.draft)}" target="_blank" rel="noopener">Entwurf in Gmail öffnen</a>`;
+    if(j.draft)acts+=`<a class="go" href="${esc(safe(j.draft))}" target="_blank" rel="noopener">${L.draft}</a>`;
     const mt='mailto:'+encodeURIComponent(j.email)+(j.body?'?subject='+encodeURIComponent(j.subject)+'&body='+encodeURIComponent(j.body):'');
-    acts+=`<a class="${j.draft?'sec':'go'}" href="${esc(mt)}">${j.body?'E-Mail mit Text öffnen':'E-Mail schreiben'}</a>`;
-    if(j.body)acts+=`<button class="sec" data-copy="${esc(id(j))}">Text kopieren</button>`;
-  }else acts+=`<a class="go" href="${esc(j.link||j.ad_url)}" target="_blank" rel="noopener">Online bewerben</a>`;
-  if(j.ad_url&&j.ad_url!==j.link)acts+=`<a class="sec" href="${esc(j.ad_url)}" target="_blank" rel="noopener">Anzeige</a>`;
-  acts+=`<button class="sec" data-done="${esc(id(j))}">${isDone?'✓ Beworben':'Als beworben markieren'}</button>`;
-  const docs=j.docs?`<details${c==='var(--red)'?' open':''}><summary>Unterlagen für diese Stelle</summary><ul>${j.docs.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></details>`:'';
-  return `<article class="job${isDone?' done':''}" style="--c:${c}">
-  <div><span class="fit ${esc(j.fit)}">${esc(j.fit)}</span><span class="meta">${esc(j.type)} · ${esc(j.country)}, ${esc(j.city)}</span></div>
+    acts+=`<a class="${j.draft?'sec':'go'}" href="${esc(mt)}">${j.body?L.mailText:L.mailWrite}</a>`;
+    if(j.body)acts+=`<button class="sec" data-copy="${esc(id(j))}">${L.copy}</button>`;
+  }else acts+=`<a class="go" href="${esc(safe(j.link||j.ad_url))}" target="_blank" rel="noopener">${L.apply}</a>`;
+  if(j.ad_url&&j.ad_url!==j.link)acts+=`<a class="sec" href="${esc(safe(j.ad_url))}" target="_blank" rel="noopener">${L.ad}</a>`;
+  acts+=`<select class="st" aria-label="${L.status}" data-st="${esc(id(j))}">${Object.entries(L.S).map(([k,v])=>`<option value="${k}"${k===s?' selected':''}>${v}</option>`).join('')}</select>`;
+  const docs=j.docs?`<details${c==='var(--red)'?' open':''}><summary>${L.docs}</summary><ul>${j.docs.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></details>`:'';
+  const sc=j.score!=null?`<span class="score" title="${esc((j.match||[]).join(' · '))}">${L.score} ${j.score}%</span>`:'';
+  const exp=cfg.lang==='fr'?(j.years||'–'):(j.german||'–');
+  return `<article class="job${s==='applied'||s==='rejected'?' done':''}" style="--c:${c}">
+  <div>${sc}<span class="fit ${esc(j.fit)}">${esc(j.fit)}</span><span class="meta">${esc(j.type)} · ${esc(j.country)}, ${esc(j.city)}</span></div>
   <h3>${esc(j.title)}</h3><div class="co">${esc(j.company)}</div>
   <p class="why">${esc(j.why)}</p>
-  ${j.gaps?`<p class="gap">Achtung: ${esc(j.gaps)}</p>`:''}
-  <p class="meta">Deutsch: ${esc(j.german||'–')}${j.contact?' · Kontakt: '+esc(j.contact):''}${j.posted?' · Online seit '+esc(j.posted):''}</p>
-  ${how==='email'?`<p class="mail">An: ${esc(j.email)}</p>`:''}
+  ${j.match&&j.match.length?`<p class="match">${esc(j.match.join(' · '))}</p>`:''}
+  ${j.gaps?`<p class="gap">${L.warn}${esc(j.gaps)}</p>`:''}
+  <p class="meta">${L.lang}${esc(exp)}${j.contact?L.contact+esc(j.contact):''}${j.posted?L.since+esc(j.posted):''}${j.deadline?' · '+L.until+esc(j.deadline):''}</p>
+  ${how==='email'?`<p class="mail">${L.to}${esc(j.email)}</p>`:''}
   ${j.note?`<p class="gap">${esc(j.note)}</p>`:''}
   ${docs}<div class="acts">${acts}</div></article>`;
 }
 function section(title,hint,jobs,c,how){
-  jobs=[...jobs].sort((a,b)=>(fitOrder[a.fit]??9)-(fitOrder[b.fit]??9));
+  jobs=[...jobs].sort((a,b)=>(b.score??-1)-(a.score??-1)||(fitOrder[a.fit]??9)-(fitOrder[b.fit]??9));
   return `<h2 style="--c:${c}"><i></i>${title} (${jobs.length})</h2><p class="hint">${hint}</p>`+
-   (jobs.length?`<div class="list">${jobs.map(j=>card(j,c,how)).join('')}</div>`:`<p class="empty">Heute nichts Neues in dieser Liste.</p>`);
+   (jobs.length?`<div class="list">${jobs.map(j=>card(j,c,how)).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
 }
-function person(p,c){
-  const d=days.find(x=>x.date===daySel.value);if(!d)return'';
+function person(t){
+  const p=t.person,c=t.color;
+  const d=days.find(x=>x.date===daySel.value);if(!d)return`<p class="empty">${L.empty}</p>`;
   const js=d.jobs.filter(j=>j.person===p),em=js.filter(j=>j.apply==='email'),po=js.filter(j=>j.apply==='portal');
-  const gut=js.filter(j=>j.fit==='Gut').length,left=js.filter(j=>!done[id(j)]).length;
+  const gut=js.filter(j=>j.fit==='Gut').length,left=js.filter(j=>!(st[id(j)]||{}).status).length;
   return `<div class="stats">
-   <div class="stat" style="--c:${c}"><b>${js.length}</b><span>neue Stellen</span></div>
-   <div class="stat" style="--c:var(--amber)"><b>${em.length}</b><span>per E-Mail</span></div>
-   <div class="stat" style="--c:var(--blue)"><b>${po.length}</b><span>Online-Portal</span></div>
-   <div class="stat" style="--c:var(--green)"><b>${gut}</b><span>passen gut</span></div>
-   <div class="stat" style="--c:var(--mute)"><b>${left}</b><span>noch offen</span></div></div>`+
-   section('Per E-Mail',p==='Mohamed'?'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.':'Anschreiben ist fertig: "E-Mail mit Text öffnen" drücken, Lebenslauf und Unterlagen (PDF) anhängen, senden. Liste der Unterlagen pro Stelle unten.',em,'var(--amber)','email')+
-   section('Online-Portal','Link öffnen und dort bewerben. Lebenslauf und Anschreiben hochladen.',po,c,'portal');
+   <div class="stat" style="--c:${c}"><b>${js.length}</b><span>${L.newj}</span></div>
+   <div class="stat" style="--c:var(--amber)"><b>${em.length}</b><span>${L.mail}</span></div>
+   <div class="stat" style="--c:var(--blue)"><b>${po.length}</b><span>${L.portal}</span></div>
+   <div class="stat" style="--c:var(--green)"><b>${gut}</b><span>${L.good}</span></div>
+   <div class="stat" style="--c:var(--mute)"><b>${left}</b><span>${L.open}</span></div></div>`+
+   section(L.secMail,p==='Badr'?L.hintMailBadr:L.hintMailOwn,em,'var(--amber)','email')+
+   section(L.secPortal,L.hintPortal,po,c,'portal');
+}
+function mineView(){
+  const all=days.flatMap(d=>d.jobs.map(j=>({...j,day:d.date})));
+  const rows=Object.entries(st).filter(([k,v])=>v&&v.status).map(([k,v])=>{const j=all.find(x=>id(x)===k)||v;return{k,v,j}}).sort((a,b)=>String(b.v.at||'').localeCompare(String(a.v.at||'')));
+  return `<h2 style="--c:var(--acc)"><i></i>${L.mine} (${rows.length})</h2><p class="hint">${db?L.privOn:L.privOff}</p>`+
+   (rows.length?`<table><tr><th>${L.col.job}</th><th>${L.col.st}</th><th>${L.col.date}</th></tr>${rows.map(({k,v,j})=>`<tr><td><b>${esc(j.title)}</b><br><span class="meta">${esc(j.company)}${j.city?' · '+esc(j.city):''}</span>${j.link?`<br><a href="${esc(safe(j.link))}" target="_blank" rel="noopener" style="color:var(--acc)">${L.ad}</a>`:''}</td><td><select class="st" aria-label="${L.status}" data-st="${esc(k)}">${Object.entries(L.S).map(([s,n])=>`<option value="${s}"${s===v.status?' selected':''}>${n}</option>`).join('')}</select></td><td class="meta">${esc((v.at||'').slice(0,10))}</td></tr>`).join('')}</table>`:`<p class="empty">${L.mineEmpty}</p>`)+
+   `<h2 style="--c:var(--acc)"><i></i>${L.hist}</h2><table><tr><th>${L.histDay}</th><th>${L.histJobs}</th></tr>${days.map(d=>`<tr><td>${esc(d.date)}</td><td>${cfg.tabs.filter(t=>t.kind==='jobs').map(t=>esc(t.label)+': '+d.jobs.filter(j=>j.person===t.person).length).join(' · ')}</td></tr>`).join('')}</table>`;
+}
+function profView(){
+  if(!prof)return'';
+  const list=a=>`<div class="tags">${(a||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+  const sk=prof.skills||{};
+  return `<h2 style="--c:var(--acc)"><i></i>${esc(prof.name)}</h2><p class="hint">${esc(prof.headline||'')} · ${esc(prof.location||'')}</p>
+  <div class="prof"><h3>${L.exp}</h3>${(prof.experience||[]).map(e=>`<p><b>${esc(e.title)}</b> · ${esc(e.company)} · ${esc(e.from)} – ${esc(e.to||'…')}</p><ul>${(e.points||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`).join('')}${prof.project?`<p class="meta">${esc(prof.project)}</p>`:''}</div>
+  <div class="prof"><h3>${L.skills}</h3>${Object.entries(sk).map(([k,v])=>`<p class="meta" style="margin:8px 0 0">${esc(k)}</p>${list(v)}`).join('')}</div>
+  ${prof.education?`<div class="prof"><h3>${L.edu}</h3><ul>${prof.education.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></div>`:''}
+  <div class="prof"><h3>${L.langs}</h3>${list(Object.entries(prof.languages||{}).map(([k,v])=>k+': '+v))}</div>
+  <div class="prof"><h3>${L.search}</h3><p class="meta">${L.titles}</p>${list(prof.search?.titles)}<p class="meta">${L.locs}</p>${list(prof.search?.locations)}${prof.search?.experience?`<p>${esc(prof.search.experience)}</p>`:''}${prof.search?.exclude?`<p class="meta">${L.excl}</p>${list(prof.search.exclude)}`:''}</div>
+  <p class="hint">${L.acct}</p>`;
 }
 function remoteView(){
-  if(!remote)return '<p class="empty">Keine Remote-Daten.</p>';
-  return `<h2 style="--c:var(--green)"><i></i>Remote-Jobs für Mohamed (${remote.offers.length})</h2><p class="hint">${esc(remote.note)} Stand ${esc(remote.date)}.</p>
+  if(!remote)return `<p class="empty">${L.noRemote}</p>`;
+  return `<h2 style="--c:var(--green)"><i></i>${L.remoteH} (${remote.offers.length})</h2><p class="hint">${esc(remote.note)}${L.asOf}${esc(remote.date)}.</p>
   <div class="list">${remote.offers.map(o=>`<article class="job" style="--c:var(--green)">
    <div><span class="fit ${esc(o.fit)}">${esc(o.fit)}</span><span class="meta">${esc(o.type)} · ${esc(o.where)}</span></div>
    <h3>${esc(o.title)}</h3><div class="co">${esc(o.company)}</div><p class="why">${esc(o.why)}</p>
-   ${o.gaps?`<p class="gap">Achtung: ${esc(o.gaps)}</p>`:''}
-   <p class="meta">${o.pay?esc(o.pay)+' · ':''}${o.deadline?'Bewerben bis '+esc(o.deadline):''}</p>
-   <div class="acts"><a class="go" href="${esc(o.link)}" target="_blank" rel="noopener">Online bewerben</a></div></article>`).join('')}</div>
-  <h2 style="--c:var(--green)"><i></i>Jobbörsen zum Selbersuchen</h2><div class="boards">${remote.boards.map(b=>`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a>`).join('')}</div>`;
+   ${o.gaps?`<p class="gap">${L.warn}${esc(o.gaps)}</p>`:''}
+   <p class="meta">${o.pay?esc(o.pay)+' · ':''}${o.deadline?L.until+esc(o.deadline):''}</p>
+   <div class="acts"><a class="go" href="${esc(safe(o.link))}" target="_blank" rel="noopener">${L.apply}</a></div></article>`).join('')}</div>
+  <h2 style="--c:var(--green)"><i></i>${L.boards}</h2><div class="boards">${remote.boards.map(b=>`<a href="${esc(safe(b.url))}" target="_blank" rel="noopener">${esc(b.name)}</a>`).join('')}</div>`;
 }
 function render(){
-  for(const t of ['mohamed','badr','remote'])document.getElementById('t-'+t).setAttribute('aria-selected',t===tab);
-  daySel.parentElement.style.visibility=tab==='remote'?'hidden':'visible';
-  main.innerHTML=tab==='badr'?person('Badr','var(--red)'):tab==='remote'?remoteView():person('Mohamed','var(--blue)');
+  const t=cfg.tabs.find(x=>x.key===tab)||cfg.tabs[0];tab=t.key;
+  for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-selected',b.dataset.t===tab);
+  daySel.parentElement.style.visibility=t.kind==='jobs'?'visible':'hidden';
+  main.innerHTML=t.kind==='jobs'?person(t):t.kind==='remote'?remoteView():t.kind==='mine'?mineView():profView();
 }
-for(const t of ['mohamed','badr','remote'])document.getElementById('t-'+t).addEventListener('click',()=>{tab=t;history.replaceState(null,'','#'+t);render()});
-addEventListener('hashchange',()=>{tab=location.hash.slice(1)||'mohamed';render()});
+async function setStatus(k,v){
+  const all=days.flatMap(d=>d.jobs),j=all.find(x=>id(x)===k)||st[k]||{};
+  const rec=v?{status:v,at:new Date().toISOString(),title:j.title||'',company:j.company||'',city:j.city||'',link:j.link||j.ad_url||''}:null;
+  if(rec)st[k]=rec;else delete st[k];
+  render();
+  if(db&&uid){try{const ref=db.doc('data/users/'+uid+'/'+docId(k));if(rec)await ref.set({...rec,key:k});else await ref.delete()}catch(e){}}
+  else store.set('jobs-status',st);
+}
+async function connect(){
+  if(!window.claude||!claude.use)return;
+  const user=await claude.use('user');
+  if(user){try{const me=await user.me();const nm=me&&me.name||'';if(nm){const w=document.getElementById('who');w.innerHTML=`<span class="av" aria-hidden="true">${esc(nm.split(/\s+/).map(x=>x[0]).join('').slice(0,2).toUpperCase())}</span><span>${esc(nm)}</span>`}}catch(e){}
+    try{uid=await user.id()}catch(e){}}
+  const d=await claude.use('db');
+  if(!d||!uid)return;
+  db=d;
+  db.collection('data/users/'+uid).onSnapshot(snap=>{
+    const s={};for(const x of snap.docs){const v=x.data();if(v&&v.key)s[v.key]={...v}}
+    if(!snap.metadata.fromCache){const old=local();const todo=Object.keys(old).filter(k=>!s[k]);
+      for(const k of todo){s[k]={status:old[k].status||'applied',at:old[k].at||''};db.doc('data/users/'+uid+'/'+docId(k)).set({...s[k],key:k}).catch(()=>{})}}
+    st=s;render();document.getElementById('foot').textContent=L.privOn;
+  },()=>{});
+}
 daySel.addEventListener('change',render);
-main.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c){const d=days.find(x=>x.date===daySel.value),j=d&&d.jobs.find(x=>id(x)===c.dataset.copy);if(j)navigator.clipboard.writeText(j.subject+'\n\n'+j.body).then(()=>{c.textContent='✓ Kopiert'},()=>{c.textContent='Kopieren nicht möglich'});return}const b=e.target.closest('[data-done]');if(!b)return;const k=b.dataset.done;done[k]=!done[k];if(!done[k])delete done[k];store.set('jobs-done',done);render()});
-Promise.all([fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null)]).then(([d,r])=>{
-  days=d;remote=r;document.getElementById('upd').textContent=days[0]?'Stand: '+days[0].date:'';daySel.innerHTML=days.map(x=>`<option value="${esc(x.date)}">${esc(new Date(x.date+'T12:00:00').toLocaleDateString('de-DE',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}))}</option>`).join('');render();
-}).catch(()=>{main.innerHTML='<p class="empty">Daten konnten nicht geladen werden.</p>'});
+addEventListener('hashchange',()=>{tab=location.hash.slice(1);render()});
+main.addEventListener('change',e=>{const s=e.target.closest('[data-st]');if(s)setStatus(s.dataset.st,s.value)});
+main.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(!c)return;const d=days.find(x=>x.date===daySel.value),j=d&&d.jobs.find(x=>id(x)===c.dataset.copy);if(j)navigator.clipboard.writeText(j.subject+'\n\n'+j.body).then(()=>{c.textContent=L.copied},()=>{c.textContent=L.nocopy})});
+Promise.all([fetch('data/config.json').then(r=>r.json()),fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null),fetch('data/profile.json').then(r=>r.json()).catch(()=>null)]).then(([c,d,r,p])=>{
+  cfg=c;L=T[c.lang]||T.de;document.documentElement.lang=c.lang;days=d;remote=r;prof=p;st=local();
+  document.getElementById('h1').innerHTML=L.h1;document.getElementById('subt').textContent=c.subtitle;document.getElementById('daylbl').textContent=L.day;
+  document.getElementById('foot').textContent=L.privOff;
+  const nav=document.getElementById('tabs');nav.innerHTML=c.tabs.map(t=>`<button role="tab" data-t="${esc(t.key)}">${esc(t.label)}</button>`).join('');
+  nav.addEventListener('click',e=>{const b=e.target.closest('button');if(b){tab=b.dataset.t;history.replaceState(null,'','#'+tab);render()}});
+  document.getElementById('upd').textContent=days[0]?(c.lang==='fr'?'Mis à jour : ':'Stand: ')+days[0].date:'';
+  daySel.innerHTML=days.map(x=>`<option value="${esc(x.date)}">${esc(new Date(x.date+'T12:00:00').toLocaleDateString(c.lang==='fr'?'fr-FR':'de-DE',{weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}))}</option>`).join('');
+  render();connect();
+}).catch(()=>{main.innerHTML='<p class="empty">Daten konnten nicht geladen werden. / Impossible de charger les données.</p>'});
 }
 </script>
 </body>

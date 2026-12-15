@@ -19,7 +19,13 @@
     "gaps": "Abgeschlossene FISI-Ausbildung oder Studium gefordert; Exchange/Storage-Erfahrung",
     "link": "mailto:info@oktron-it.de",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1209024696-S",
-    "note": "Per E-Mail mit Lebenslauf und Zeugnissen"
+    "note": "Per E-Mail mit Lebenslauf und Zeugnissen",
+    "score": 71,
+    "match": [
+     "Skills: server, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Badr",
@@ -142,7 +148,13 @@
     "gaps": "Erfahrung nicht angegeben; GPU/CUDA neu für dich",
     "link": "https://www.glassdoor.co.uk/job-listing/linux-systems-engineer-hyperfusion-computing-services-fze-JV_IC2204498_KO0,22_KE23,57.htm?jl=1010350436935",
     "ad_url": "https://www.glassdoor.co.uk/job-listing/linux-systems-engineer-hyperfusion-computing-services-fze-JV_IC2204498_KO0,22_KE23,57.htm?jl=1010350436935",
-    "note": "Über Glassdoor bewerben (Login nötig), Englisch"
+    "note": "Über Glassdoor bewerben (Login nötig), Englisch",
+    "score": 75,
+    "match": [
+     "Skills: linux, python, server",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -161,7 +173,14 @@
     "gaps": "2–4 Jahre und Bachelor gefordert; 24/7-Schichten; AZ-104 oder CKA erwünscht",
     "link": "https://www.glassdoor.com/job-listing/junior-azure-system-administrator-avanza-solutions-JV_IC2204498_KO0,33_KE34,50.htm?jl=1010339306259",
     "ad_url": "https://www.glassdoor.com/job-listing/junior-azure-system-administrator-avanza-solutions-JV_IC2204498_KO0,33_KE34,50.htm?jl=1010339306259",
-    "note": "Über Glassdoor bewerben (Login nötig), Englisch"
+    "note": "Über Glassdoor bewerben (Login nötig), Englisch",
+    "score": 58,
+    "match": [
+     "Skills: linux, kubernetes, azure",
+     "Zielberuf",
+     "Ort passt",
+     "Verlangt 2 Jahre"
+    ]
    }
   ]
  },
@@ -185,7 +204,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207950173-S",
     "posted": "2026-12-03",
-    "note": ""
+    "note": "",
+    "score": 86,
+    "match": [
+     "Skills: server, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -204,7 +229,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-15880-k54665.2040-S",
     "posted": "2026-12-01",
-    "note": "Auch Online-Button möglich"
+    "note": "Auch Online-Button möglich",
+    "score": 69,
+    "match": [
+     "Skills: netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -223,7 +254,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10001-1004123066-S",
     "posted": "2026-12-07",
-    "note": "Kennziffer Verw. 07/26 im Betreff! Frist 06.01.2027"
+    "note": "Kennziffer Verw. 07/26 im Betreff! Frist 06.01.2027",
+    "score": 71,
+    "match": [
+     "Skills: server, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -242,7 +279,12 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-14866-18059-S",
     "posted": "2026-12-14",
-    "note": "Ganz neu (heute)"
+    "note": "Ganz neu (heute)",
+    "score": 49,
+    "match": [
+     "Skills: linux, server, backup",
+     "Ort passt"
+    ]
    },
    {
     "person": "Badr",
@@ -500,7 +542,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208815008-S",
     "posted": "2026-11-26",
-    "note": "Frühesten Starttermin und Gehaltswunsch angeben"
+    "note": "Frühesten Starttermin und Gehaltswunsch angeben",
+    "score": 92,
+    "match": [
+     "Skills: linux, server, netzwerk, backup",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -519,7 +567,13 @@
     "link": "https://www.dms-gruppe.de",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10001-1004071681-S",
     "posted": "2026-11-26",
-    "note": ""
+    "note": "",
+    "score": 71,
+    "match": [
+     "Skills: linux, m365",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -538,7 +592,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1208906952-S",
     "posted": "2026-12-03",
-    "note": "Auch per Post: Ronneburger Str. 106, 08412 Werdau"
+    "note": "Auch per Post: Ronneburger Str. 106, 08412 Werdau",
+    "score": 85,
+    "match": [
+     "Skills: linux, firewall, server, netzwerk, cloud, backup",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -557,7 +617,13 @@
     "link": "",
     "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-21369-k63584.1021-S",
     "posted": "2026-12-07",
-    "note": "Button nennt karriere@prolicht.com: beide Adressen in CC"
+    "note": "Button nennt karriere@prolicht.com: beide Adressen in CC",
+    "score": 66,
+    "match": [
+     "Skills: linux, m365, server, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -576,7 +642,13 @@
     "link": "",
     "ad_url": "https://www.bit.nl/en/about-bit/working-at-bit/wanted-linux-devops-engineer",
     "posted": "",
-    "note": "Nur wenn du es mit Englisch versuchen willst"
+    "note": "Nur wenn du es mit Englisch versuchen willst",
+    "score": 52,
+    "match": [
+     "Skills: linux",
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Mohamed",
@@ -595,7 +667,12 @@
     "link": "https://www.wearedevelopers.com/en/jobs/ext/6199166/junior-devops-engineer",
     "ad_url": "https://www.wearedevelopers.com/en/jobs/ext/6199166/junior-devops-engineer",
     "posted": "",
-    "note": "Button 'Apply for this position' oder bestmix.com"
+    "note": "Button 'Apply for this position' oder bestmix.com",
+    "score": 73,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
    },
    {
     "person": "Badr",
