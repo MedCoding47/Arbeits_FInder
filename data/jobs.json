@@ -124,6 +124,44 @@
      "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
      "Praktikums- oder Arbeitsnachweise (Werkstatt)"
     ]
+   },
+   {
+    "person": "Mohamed",
+    "type": "Job",
+    "apply": "portal",
+    "contact": "",
+    "email": "",
+    "german": "Englisch",
+    "posted": "2026-12-10",
+    "country": "VAE",
+    "city": "Dubai",
+    "company": "Hyperfusion Computing Services FZE",
+    "title": "Linux Systems Engineer",
+    "fit": "OK",
+    "why": "Reine Linux-Server-Arbeit (CentOS/Debian/Ubuntu), Ansible, Prometheus/Grafana, Bash/Python – klarer DevOps-Weg",
+    "gaps": "Erfahrung nicht angegeben; GPU/CUDA neu für dich",
+    "link": "https://www.glassdoor.co.uk/job-listing/linux-systems-engineer-hyperfusion-computing-services-fze-JV_IC2204498_KO0,22_KE23,57.htm?jl=1010350436935",
+    "ad_url": "https://www.glassdoor.co.uk/job-listing/linux-systems-engineer-hyperfusion-computing-services-fze-JV_IC2204498_KO0,22_KE23,57.htm?jl=1010350436935",
+    "note": "Über Glassdoor bewerben (Login nötig), Englisch"
+   },
+   {
+    "person": "Mohamed",
+    "type": "Job",
+    "apply": "portal",
+    "contact": "",
+    "email": "",
+    "german": "Englisch",
+    "posted": "2026-12-14",
+    "country": "VAE",
+    "city": "Dubai",
+    "company": "Avanza Solutions",
+    "title": "Junior Azure System Administrator (Core Banking / FinTech)",
+    "fit": "Schwer",
+    "why": "Junior-Rolle mit Azure, Linux, Kubernetes/AKS",
+    "gaps": "2–4 Jahre und Bachelor gefordert; 24/7-Schichten; AZ-104 oder CKA erwünscht",
+    "link": "https://www.glassdoor.com/job-listing/junior-azure-system-administrator-avanza-solutions-JV_IC2204498_KO0,33_KE34,50.htm?jl=1010339306259",
+    "ad_url": "https://www.glassdoor.com/job-listing/junior-azure-system-administrator-avanza-solutions-JV_IC2204498_KO0,33_KE34,50.htm?jl=1010339306259",
+    "note": "Über Glassdoor bewerben (Login nötig), Englisch"
    }
   ]
  },
