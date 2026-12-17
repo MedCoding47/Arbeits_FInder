@@ -152,8 +152,27 @@ function person(t){
    <div class="stat" style="--c:var(--blue)"><b>${po.length}</b><span>${L.portal}</span></div>
    <div class="stat" style="--c:var(--green)"><b>${gut}</b><span>${L.good}</span></div>
    <div class="stat" style="--c:var(--mute)"><b>${left}</b><span>${L.open}</span></div></div>`+
+   (t.byRegion?REG.map(([k,n])=>regionSection(n,js.filter(j=>region(j)===k),c)).join(''):
    section(L.secMail,p==='Badr'?L.hintMailBadr:L.hintMailOwn,em,'var(--amber)','email')+
-   section(L.secPortal,L.hintPortal,po,c,'portal');
+   section(L.secPortal,L.hintPortal,po,c,'portal'));
+}
+const REG=[['ma','Marokko'],['de','Deutschland – Jobs'],['aus','Ausbildung'],['lu','Luxemburg'],['at','Österreich'],['ch','Schweiz'],['gulf','VAE & Saudi-Arabien'],['eu','Andere Länder / Remote']];
+function region(j){
+  if(j.type==='Ausbildung')return'aus';
+  const c=(j.country||'').toLowerCase();
+  if(/marok|maroc|morocco/.test(c))return'ma';
+  if(/deutsch|germany/.test(c))return'de';
+  if(/luxem/.test(c))return'lu';
+  if(/österr|oesterr|austria/.test(c))return'at';
+  if(/schweiz|switz|suisse/.test(c))return'ch';
+  if(/vae|uae|emirat|saudi|katar|qatar|oman|kuwait|bahrain/.test(c))return'gulf';
+  return'eu';
+}
+function regionSection(title,jobs,c){
+  jobs=[...jobs].sort((a,b)=>(a.apply==='email'?0:1)-(b.apply==='email'?0:1)||(b.score??-1)-(a.score??-1)||(fitOrder[a.fit]??9)-(fitOrder[b.fit]??9));
+  const em=jobs.filter(j=>j.apply==='email').length;
+  return `<h2 style="--c:${c}"><i></i>${esc(title)} (${jobs.length})</h2>`+
+   (jobs.length?`<p class="hint">${L.mail}: ${em} · ${L.portal}: ${jobs.length-em}</p><div class="list">${jobs.map(j=>card(j,j.apply==='email'?'var(--amber)':c,j.apply)).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
 }
 function mineView(){
   const all=days.flatMap(d=>d.jobs.map(j=>({...j,day:d.date})));
