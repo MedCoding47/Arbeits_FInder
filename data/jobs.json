@@ -1,5 +1,113 @@
 [
  {
+  "date": "2026-12-17",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "apply": "email",
+    "country": "Deutschland",
+    "city": "Bocholt",
+    "company": "BTG Feldberg & Sohn GmbH & Co. KG",
+    "title": "Ausbildung 2027 Fachinformatiker für Systemintegration (m/w/d)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "FISI-Ausbildung 2027 mit Netzwerken, Servern und Systemen; Umschulung/Praktikum möglich",
+    "gaps": "Fachhochschulreife oder Abitur gefordert; auch Arbeitsplatz-Einrichtung",
+    "contact": "Vecihe Dalbun (Recruiting)",
+    "email": "deinWeg@btg-feldberg.de",
+    "link": "mailto:deinWeg@btg-feldberg.de",
+    "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10000-1207117306-S",
+    "posted": "2026-12-16",
+    "note": "Per E-Mail (Lebenslauf, Zeugnisse) oder Online-Formular",
+    "score": 86,
+    "match": [
+     "Skills: server, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Badr",
+    "apply": "email",
+    "country": "Deutschland",
+    "city": "Bocholt",
+    "company": "BTG Feldberg & Sohn GmbH & Co. KG",
+    "title": "Ausbildung 2027 Kfz-Mechatroniker für Nutzfahrzeugtechnik (m/w/d)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "Nfz-Ausbildung 2027, Hauptschulabschluss reicht – passt zu Nfz-Praktikum und ALSA Bus",
+    "gaps": "Keine",
+    "contact": "Jörg van der Linde (Personal)",
+    "email": "deinWeg@btg-feldberg.de",
+    "link": "mailto:deinWeg@btg-feldberg.de",
+    "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-10001-1004166673-S",
+    "posted": "2026-12-16",
+    "note": "Auch Online-Formular; Tel. 02871 9970-715",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an BTG Feldberg & Sohn GmbH & Co. KG",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "apply": "portal",
+    "country": "Deutschland",
+    "city": "Recklinghausen",
+    "company": "Porsche Zentrum Recklinghausen",
+    "title": "Ausbildung Kfz-Mechatroniker/in (m/w/d) in diversen Schwerpunkten zum 01.08.2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "nicht angegeben",
+    "why": "Start 01.08.2027, Hochvolt/E-Mobilität möglich",
+    "gaps": "Guter Realschulabschluss gefordert",
+    "contact": "Heino Joppe",
+    "email": "",
+    "link": "https://de.indeed.com/viewjob?jk=c80c378ad39f6dc4",
+    "ad_url": "https://de.indeed.com/viewjob?jk=c80c378ad39f6dc4",
+    "posted": "2026-12-17",
+    "note": "Online über softgarden (Link in der Anzeige)",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Porsche Zentrum Recklinghausen",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "apply": "portal",
+    "country": "Deutschland",
+    "city": "Melsdorf (Kiel)",
+    "company": "REMONDIS GmbH & Co. KG, Region Nord",
+    "title": "Ausbildung zum KFZ-Mechatroniker – Fachrichtung Nutzfahrzeugtechnik (m/w/d)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "Nfz-Ausbildung (Entsorgungsfahrzeuge)",
+    "gaps": "Mittlerer Bildungsabschluss gefordert",
+    "contact": "Stephan Portwich",
+    "email": "",
+    "link": "https://de.indeed.com/viewjob?jk=8cef7d3da32c3ec6",
+    "ad_url": "https://de.indeed.com/viewjob?jk=8cef7d3da32c3ec6",
+    "posted": "2026-12-17",
+    "note": "Bewerbung über remondis-karriere.de (Stellen-Nr. 182464)",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an REMONDIS GmbH & Co. KG, Region Nord",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "jobs": [
    {
