@@ -156,7 +156,7 @@ function person(t){
    section(L.secMail,p==='Badr'?L.hintMailBadr:L.hintMailOwn,em,'var(--amber)','email')+
    section(L.secPortal,L.hintPortal,po,c,'portal'));
 }
-const REG=[['ma','Marokko'],['de','Deutschland – Jobs'],['aus','Ausbildung'],['lu','Luxemburg'],['at','Österreich'],['ch','Schweiz'],['gulf','VAE & Saudi-Arabien'],['eu','Andere Länder / Remote']];
+const REG=[['ma','Marokko'],['de','Deutschland – Jobs'],['aus','Ausbildung'],['lu','Luxemburg'],['at','Österreich'],['ch','Schweiz'],['cz','Tschechien'],['gulf','VAE & Saudi-Arabien'],['eu','Andere Länder / Remote']];
 function region(j){
   if(j.type==='Ausbildung')return'aus';
   const c=(j.country||'').toLowerCase();
@@ -165,6 +165,7 @@ function region(j){
   if(/luxem/.test(c))return'lu';
   if(/österr|oesterr|austria/.test(c))return'at';
   if(/schweiz|switz|suisse/.test(c))return'ch';
+  if(/tschech|czech|česk/.test(c))return'cz';
   if(/vae|uae|emirat|saudi|katar|qatar|oman|kuwait|bahrain/.test(c))return'gulf';
   return'eu';
 }

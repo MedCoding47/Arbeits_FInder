@@ -520,6 +520,31 @@
      "Zielberuf",
      "Verlangt 3+ Jahre"
     ]
+   },
+   {
+    "person": "Mohamed",
+    "apply": "portal",
+    "country": "Tschechien",
+    "city": "Pilsen (Plzeň)",
+    "company": "Mitsubishi Electric ICONICS Digital Solutions Czech",
+    "title": "Cloud Operations Engineer",
+    "type": "Job",
+    "fit": "Schwer",
+    "german": "Englisch",
+    "why": "Deployments mit Azure DevOps, PowerShell/Python, Windows Server/Linux, Backups, Patching – kein Tschechisch nötig",
+    "gaps": "Ca. 3 Jahre Erfahrung; starkes Azure und Terraform/Bicep gefordert",
+    "contact": "",
+    "email": "",
+    "link": "https://www.glassdoor.com/job-listing/cloud-operations-engineer-mitsubishi-electric-iconics-digital-solutions-czech-sro-JV_KO0,25_KE26,81.htm?jl=1010355753051",
+    "ad_url": "https://www.glassdoor.com/job-listing/cloud-operations-engineer-mitsubishi-electric-iconics-digital-solutions-czech-sro-JV_KO0,25_KE26,81.htm?jl=1010355753051",
+    "posted": "2026-12-17",
+    "note": "Easy Apply über Glassdoor",
+    "score": 56,
+    "match": [
+     "Skills: linux, windows server, powershell, python, azure devops, server",
+     "Zielberuf",
+     "Verlangt 3+ Jahre"
+    ]
    }
   ]
  },
