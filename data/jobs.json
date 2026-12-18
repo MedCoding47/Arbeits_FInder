@@ -1,5 +1,185 @@
 [
  {
+  "date": "2026-12-18",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Marokko",
+    "city": "Casablanca (Bouskoura)",
+    "company": "Hyundai (Global Engines)",
+    "title": "Administrateur Infrastructure & Sauvegarde",
+    "type": "Job",
+    "fit": "OK",
+    "german": "Französisch",
+    "why": "Windows Server, VMware/Nutanix, Veeam, Backup/Restore, PRA/PCA – Serverarbeit, kein Support",
+    "gaps": "2–3 Jahre gefordert; Bac+3; Gehalt unbekannt – nur wenn klar besser bezahlt",
+    "ad_url": "https://www.rekrute.com/offre-emploi-administrateur-infrastructure-sauvegarde-recrutement-hyundai-global-engines-casablanca-188640.html",
+    "posted": "2026-11-19",
+    "note": "Über ReKrute bewerben; offen bis 19.01.2027",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.rekrute.com/offre-emploi-administrateur-infrastructure-sauvegarde-recrutement-hyundai-global-engines-casablanca-188640.html",
+    "score": 72,
+    "match": [
+     "Skills: windows server, server, backup",
+     "Zielberuf",
+     "Ort passt",
+     "Verlangt 2 Jahre"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Quakenbrück",
+    "company": "RUF Lebensmittelwerk KG",
+    "title": "Ausbildung Fachinformatiker für Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "FISI-Ausbildung 2027, keine formalen Voraussetzungen genannt",
+    "gaps": "Start nicht genau angegeben",
+    "ad_url": "https://de.indeed.com/viewjob?jk=3d6f11b99285426f",
+    "posted": "2026-12-18",
+    "note": "Mit Indeed bewerben",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=3d6f11b99285426f",
+    "score": 76,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Luxemburg",
+    "city": "Wiltz",
+    "company": "L.E.A.SE. S.A.",
+    "title": "IT Administrator",
+    "type": "Job",
+    "fit": "Schwer",
+    "german": "gut",
+    "why": "Server- und Systemadministration, VMs, Installationen/Upgrades, Monitoring, Doku",
+    "gaps": "2–5 Jahre; gutes Deutsch; auch Level-2-Support; Arbeitserlaubnis für Nicht-EU schwer",
+    "ad_url": "https://en.moovijob.com/job-offers/lease-sa/it-administrator-41884",
+    "posted": "2026-12-18",
+    "note": "Online über Moovijob (CV + Motivationsschreiben)",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://en.moovijob.com/job-offers/lease-sa/it-administrator-41884",
+    "score": 40,
+    "match": [
+     "Skills: server",
+     "Zielberuf",
+     "Verlangt 2 Jahre"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Österreich",
+    "city": "Wörgl (Tirol)",
+    "company": "Berger Logistik GmbH",
+    "title": "IT System Administrator (m/w/d)",
+    "type": "Job",
+    "fit": "OK",
+    "german": "B1",
+    "why": "M365/Azure, Entra ID, MFA/Conditional Access – Deutsch B1 reicht",
+    "gaps": "Teilweise 1st/2nd-Level-Helpdesk; keine Serveradministration genannt",
+    "ad_url": "https://www.karriere.at/jobs/10038926",
+    "posted": "2026-12-18",
+    "note": "Smart bewerben über karriere.at; ab 38.333 € brutto/Jahr (laut Anzeige deutlich mehr)",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.karriere.at/jobs/10038926",
+    "score": 66,
+    "match": [
+     "Skills: m365, server, azure",
+     "Zielberuf"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Tschechien",
+    "city": "Brno",
+    "company": "ESET Research Czech Republic",
+    "title": "Cloud Engineer (Azure & Kubernetes)",
+    "type": "Job",
+    "fit": "Schwer",
+    "german": "Englisch",
+    "why": "Docker, Azure, Git, Python/Bash – kein Tschechisch nötig, Maturita reicht",
+    "gaps": "Starke Azure/AKS-, Terraform-, Jenkins- und Helm-Erfahrung gefordert",
+    "ad_url": "https://www.jobs.cz/rpd/2000983558/",
+    "posted": "2026-12-17",
+    "note": "Über jobs.cz ('Odpovědět')",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.jobs.cz/rpd/2000983558/",
+    "score": 62,
+    "match": [
+     "Skills: docker, kubernetes, python, git, cloud, azure",
+     "Zielberuf"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "city": "Dortmund",
+    "company": "Daimler Truck AG (Daimler Buses GmbH)",
+    "title": "Ausbildung zum Kfz-Mechatroniker, Fachrichtung Nutzfahrzeugtechnik (w/m/d)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "Bus-Ausbildung bei Daimler Buses – passt genau zu ALSA Bus und Mercedes-Nfz-Praktikum",
+    "gaps": "Details auf Indeed nicht lesbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=b15596504a1afa7f",
+    "posted": "2026-12-18",
+    "note": "Über Indeed / Daimler-Truck-Karriereseite",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=b15596504a1afa7f",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Daimler Truck AG (Daimler Buses GmbH)",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "city": "Korschenbroich",
+    "company": "Erkes Nutzfahrzeuge Service GmbH",
+    "title": "Ausbildung Kfz-Mechatroniker (m/w/d) Nutzfahrzeuge",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "nicht angegeben",
+    "why": "Nfz-Werkstatt",
+    "gaps": "Details auf Indeed nicht lesbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=4826cb5a2c915d59",
+    "posted": "2026-12-18",
+    "note": "Über Indeed bewerben",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=4826cb5a2c915d59",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Erkes Nutzfahrzeuge Service GmbH",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "jobs": [
    {
