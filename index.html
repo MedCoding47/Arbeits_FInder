@@ -191,13 +191,13 @@ function recapView(){
    <div class="stat" style="--c:var(--amber)"><b>${open.filter(j=>j.new).length}</b><span>neu diese Woche</span></div>
    <div class="stat" style="--c:var(--green)"><b>${open.filter(j=>j.fit==='Gut').length}</b><span>passen gut</span></div>
    <div class="stat" style="--c:var(--mute)"><b>${done}</b><span>schon erledigt</span></div></div>
-   <p class="hint">Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.</p>`;
+   <p class="hint">Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche (Web und Chrome). Bei E-Mail-Stellen ist das Anschreiben fertig: „E-Mail mit Text öffnen“, Lebenslauf und Unterlagen anhängen, senden. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.</p>`;
   for(const t of people){
     const js=open.filter(j=>j.person===t.person);if(!js.length&&!recap.jobs.some(j=>j.person===t.person))continue;
     const srt=a=>[...a].sort((x,y)=>(fitOrder[x.fit]??9)-(fitOrder[y.fit]??9)||(y.score??-1)-(x.score??-1));
     const nw=srt(js.filter(j=>j.new)),old=srt(js.filter(j=>!j.new));
-    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – neu diese Woche (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)','portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
-    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – noch offen aus der Woche (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,t.color,'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – neu diese Woche (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)',j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – noch offen aus der Woche (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,j.apply==='email'?'var(--amber)':t.color,j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
   }
   return h;
 }
