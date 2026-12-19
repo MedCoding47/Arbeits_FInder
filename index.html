@@ -185,19 +185,19 @@ function mineView(){
 function recapView(){
   if(!recap)return `<p class="empty">${L.empty}</p>`;
   const people=cfg.tabs.filter(t=>t.kind==='jobs');
-  const open=recap.jobs.filter(j=>!(st[id(j)]||{}).status),done=recap.jobs.length-open.length;
+  const fr=cfg.lang==='fr',open=recap.jobs.filter(j=>!(st[id(j)]||{}).status),done=recap.jobs.length-open.length;
   let h=`<div class="stats">
-   <div class="stat" style="--c:var(--acc)"><b>${open.length}</b><span>heute bewerben</span></div>
-   <div class="stat" style="--c:var(--amber)"><b>${open.filter(j=>j.new).length}</b><span>neu diese Woche</span></div>
-   <div class="stat" style="--c:var(--green)"><b>${open.filter(j=>j.fit==='Gut').length}</b><span>passen gut</span></div>
-   <div class="stat" style="--c:var(--mute)"><b>${done}</b><span>schon erledigt</span></div></div>
-   <p class="hint">Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche (Web und Chrome). Bei E-Mail-Stellen ist das Anschreiben fertig: „E-Mail mit Text öffnen“, Lebenslauf und Unterlagen anhängen, senden. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.</p>`;
+   <div class="stat" style="--c:var(--acc)"><b>${open.length}</b><span>${fr?'à postuler aujourd\'hui':'heute bewerben'}</span></div>
+   <div class="stat" style="--c:var(--amber)"><b>${open.filter(j=>j.new).length}</b><span>${fr?'nouvelles cette semaine':'neu diese Woche'}</span></div>
+   <div class="stat" style="--c:var(--green)"><b>${open.filter(j=>j.fit==='Gut').length}</b><span>${L.good}</span></div>
+   <div class="stat" style="--c:var(--mute)"><b>${done}</b><span>${fr?'déjà traitées':'schon erledigt'}</span></div></div>
+   <p class="hint">${fr?`Toutes les offres de la semaine (${esc(recap.from)} – ${esc(recap.to)}) sans statut, plus les nouvelles trouvées par la recherche Chrome. Mets le statut « Postulé » après chaque candidature et l'offre disparaît d'ici.`:`Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche (Web und Chrome). Bei E-Mail-Stellen ist das Anschreiben fertig: „E-Mail mit Text öffnen“, Lebenslauf und Unterlagen anhängen, senden. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.`}</p>`;
   for(const t of people){
     const js=open.filter(j=>j.person===t.person);if(!js.length&&!recap.jobs.some(j=>j.person===t.person))continue;
     const srt=a=>[...a].sort((x,y)=>(fitOrder[x.fit]??9)-(fitOrder[y.fit]??9)||(y.score??-1)-(x.score??-1));
     const nw=srt(js.filter(j=>j.new)),old=srt(js.filter(j=>!j.new));
-    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – neu diese Woche (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)',j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
-    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – noch offen aus der Woche (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,j.apply==='email'?'var(--amber)':t.color,j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – ${fr?'nouvelles cette semaine':'neu diese Woche'} (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)',j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – ${fr?'encore ouvertes de la semaine':'noch offen aus der Woche'} (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,j.apply==='email'?'var(--amber)':t.color,j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
   }
   return h;
 }
