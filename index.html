@@ -104,7 +104,7 @@ fr:{h1:'Chaque jour de <em>nouvelles offres</em>, prêtes à postuler',day:'Jour
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const safe=u=>/^(https:|mailto:)/i.test(String(u||''))?u:'#';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return{}}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let cfg=null,L=T.de,days=[],remote=null,prof=null,tab=location.hash.slice(1),st={},db=null,uid=null;
+let cfg=null,L=T.de,days=[],remote=null,recap=null,prof=null,tab=location.hash.slice(1),st={},db=null,uid=null;
 const main=document.getElementById('main'),daySel=document.getElementById('day');
 const id=j=>(j.company+'|'+j.title).toLowerCase();
 const docId=k=>k.replace(/[^a-z0-9]+/g,'-').slice(0,120);
@@ -182,6 +182,25 @@ function mineView(){
    (rows.length?`<table><tr><th>${L.col.job}</th><th>${L.col.st}</th><th>${L.col.date}</th></tr>${rows.map(({k,v,j})=>`<tr><td><b>${esc(j.title)}</b><br><span class="meta">${esc(j.company)}${j.city?' · '+esc(j.city):''}</span>${j.link?`<br><a href="${esc(safe(j.link))}" target="_blank" rel="noopener" style="color:var(--acc)">${L.ad}</a>`:''}</td><td><select class="st" aria-label="${L.status}" data-st="${esc(k)}">${Object.entries(L.S).map(([s,n])=>`<option value="${s}"${s===v.status?' selected':''}>${n}</option>`).join('')}</select></td><td class="meta">${esc((v.at||'').slice(0,10))}</td></tr>`).join('')}</table>`:`<p class="empty">${L.mineEmpty}</p>`)+
    `<h2 style="--c:var(--acc)"><i></i>${L.hist}</h2><table><tr><th>${L.histDay}</th><th>${L.histJobs}</th></tr>${days.map(d=>`<tr><td>${esc(d.date)}</td><td>${cfg.tabs.filter(t=>t.kind==='jobs').map(t=>esc(t.label)+': '+d.jobs.filter(j=>j.person===t.person).length).join(' · ')}</td></tr>`).join('')}</table>`;
 }
+function recapView(){
+  if(!recap)return `<p class="empty">${L.empty}</p>`;
+  const people=cfg.tabs.filter(t=>t.kind==='jobs');
+  const open=recap.jobs.filter(j=>!(st[id(j)]||{}).status),done=recap.jobs.length-open.length;
+  let h=`<div class="stats">
+   <div class="stat" style="--c:var(--acc)"><b>${open.length}</b><span>heute bewerben</span></div>
+   <div class="stat" style="--c:var(--amber)"><b>${open.filter(j=>j.new).length}</b><span>neu diese Woche</span></div>
+   <div class="stat" style="--c:var(--green)"><b>${open.filter(j=>j.fit==='Gut').length}</b><span>passen gut</span></div>
+   <div class="stat" style="--c:var(--mute)"><b>${done}</b><span>schon erledigt</span></div></div>
+   <p class="hint">Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.</p>`;
+  for(const t of people){
+    const js=open.filter(j=>j.person===t.person);if(!js.length&&!recap.jobs.some(j=>j.person===t.person))continue;
+    const srt=a=>[...a].sort((x,y)=>(fitOrder[x.fit]??9)-(fitOrder[y.fit]??9)||(y.score??-1)-(x.score??-1));
+    const nw=srt(js.filter(j=>j.new)),old=srt(js.filter(j=>!j.new));
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – neu diese Woche (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)','portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – noch offen aus der Woche (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,t.color,'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+  }
+  return h;
+}
 function profView(){
   if(!prof)return'';
   const list=a=>`<div class="tags">${(a||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
@@ -209,7 +228,7 @@ function render(){
   const t=cfg.tabs.find(x=>x.key===tab)||cfg.tabs[0];tab=t.key;
   for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-selected',b.dataset.t===tab);
   daySel.parentElement.style.visibility=t.kind==='jobs'?'visible':'hidden';
-  main.innerHTML=t.kind==='jobs'?person(t):t.kind==='remote'?remoteView():t.kind==='mine'?mineView():profView();
+  main.innerHTML=t.kind==='jobs'?person(t):t.kind==='remote'?remoteView():t.kind==='mine'?mineView():t.kind==='recap'?recapView():profView();
 }
 async function setStatus(k,v){
   const all=days.flatMap(d=>d.jobs),j=all.find(x=>id(x)===k)||st[k]||{};
@@ -238,7 +257,7 @@ daySel.addEventListener('change',render);
 addEventListener('hashchange',()=>{tab=location.hash.slice(1);render()});
 main.addEventListener('change',e=>{const s=e.target.closest('[data-st]');if(s)setStatus(s.dataset.st,s.value)});
 main.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(!c)return;const d=days.find(x=>x.date===daySel.value),j=d&&d.jobs.find(x=>id(x)===c.dataset.copy);if(j)navigator.clipboard.writeText(j.subject+'\n\n'+j.body).then(()=>{c.textContent=L.copied},()=>{c.textContent=L.nocopy})});
-Promise.all([fetch('data/config.json').then(r=>r.json()),fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null),fetch('data/profile.json').then(r=>r.json()).catch(()=>null)]).then(([c,d,r,p])=>{
+Promise.all([fetch('data/config.json').then(r=>r.json()),fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null),fetch('data/profile.json').then(r=>r.json()).catch(()=>null),fetch('data/recap.json').then(r=>r.json()).catch(()=>null)]).then(([c,d,r,p,rc])=>{recap=rc;
   cfg=c;L=T[c.lang]||T.de;document.documentElement.lang=c.lang;days=d;remote=r;prof=p;st=local();
   document.getElementById('h1').innerHTML=L.h1;document.getElementById('subt').textContent=c.subtitle;document.getElementById('daylbl').textContent=L.day;
   document.getElementById('foot').textContent=L.privOff;
