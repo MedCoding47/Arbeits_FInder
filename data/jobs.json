@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-20",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Berlin",
+    "company": "ver.di – Vereinte Dienstleistungsgewerkschaft",
+    "title": "Ausbildung Fachinformatiker*in für Systemintegration (Start 01.09.2027)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Sicheres Deutsch",
+    "why": "FISI-Ausbildung, 3 Plätze; IT-Vorkenntnisse willkommen, gutes Englisch gefragt",
+    "gaps": "Verlangt MSA/Fachhochschulreife oder Abitur mit guten Noten (Anerkennung nötig); sicheres Deutsch in Wort und Schrift; Frist 15.01.2027; keine Fotos senden",
+    "ad_url": "https://de.indeed.com/viewjob?jk=2444bf2d200e5c72",
+    "posted": "2026-12-18",
+    "note": "Online-Formular über Indeed",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=2444bf2d200e5c72",
+    "score": 76,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Köln",
+    "company": "Bechtle",
+    "title": "Ausbildung zum Fachinformatiker für Systemintegration (w/m/d) (Start 2027)",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Gute Deutschkenntnisse",
+    "why": "Großes IT-Systemhaus; FISI-Ausbildung ab 01.08.2027",
+    "gaps": "Verlangt Fachhochschulreife oder gute mittlere Reife (Anerkennung nötig); Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=5b0ba58cd16156fa",
+    "posted": "",
+    "note": "Bewerbung über Bechtle-Portal (Weiter zur Bewerbung)",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=5b0ba58cd16156fa",
+    "score": 76,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Schweiz",
+    "city": "Zürich",
+    "company": "Microdul AG",
+    "title": "IT Systemadministrator / System Engineer (a) Produktion",
+    "type": "Job",
+    "fit": "Schwer",
+    "german": "Fließend Deutsch + Englisch",
+    "why": "Windows Server, Linux, AD, M365, PowerShell – passt fachlich",
+    "gaps": "Verlangt mind. 4 Jahre in vergleichbarer Rolle und IT-Ausbildung; Nicht-EU-Bewilligung in CH schwierig",
+    "ad_url": "https://www.jobs.ch/en/vacancies/detail/2ed02c12-0fe1-485f-bb89-930f11073a64/",
+    "posted": "2026-12-18",
+    "note": "Online über jobs.ch; keine Vermittler",
+    "contact": "Susanne Lampert (HR)",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.jobs.ch/en/vacancies/detail/2ed02c12-0fe1-485f-bb89-930f11073a64/",
+    "score": 56,
+    "match": [
+     "Skills: linux, windows server, m365, powershell, server",
+     "Zielberuf",
+     "Verlangt 4+ Jahre"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "jobs": [
    {
