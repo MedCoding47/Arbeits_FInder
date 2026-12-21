@@ -1,5 +1,108 @@
 [
  {
+  "date": "2026-12-21",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Berlin",
+    "company": "INWX GmbH (InterNetworX)",
+    "title": "Junior Linux Systemadministrator (m/w/d)",
+    "type": "Job",
+    "fit": "Gut",
+    "german": "Mind. B2",
+    "why": "Junior-Stelle: Debian-Server pflegen, Monitoring (Zabbix, Prometheus, Grafana), Ansible lernen; viele Jahre Erfahrung ausdrücklich nicht nötig",
+    "gaps": "Verlangt Deutsch B2 (Prüfung am 02.02.2027) und eine Fachinformatiker-Ausbildung oder vergleichbare Qualifikation; Präsenz im Büro Berlin-Kreuzberg (2 Tage Homeoffice); Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://www.inwx.de/en/aboutus/jobs/698adae5c6118e81d9fd1d78",
+    "posted": "",
+    "note": "Bewerbung per E-Mail, am liebsten alles in EINER PDF (Kontakt: Tim)",
+    "contact": "Tim",
+    "email": "jobs@internetworx.com",
+    "apply": "email",
+    "link": "https://www.inwx.de/en/aboutus/jobs/698adae5c6118e81d9fd1d78",
+    "score": 83,
+    "match": [
+     "Skills: linux, server",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Würzburg",
+    "company": "Janus Sicherheitsdienst GmbH",
+    "title": "Fachinformatiker für Systemintegration oder Anwendungsentwicklung (m/w/d)",
+    "type": "Job",
+    "fit": "OK",
+    "german": "Gute Deutschkenntnisse",
+    "why": "Microsoft 365, Netzwerk- und Sicherheitsinfrastruktur, Linux- und Docker-Grundlagen gefragt; Bewerbung direkt per E-Mail",
+    "gaps": "Verlangt abgeschlossene Fachinformatiker-Ausbildung, Studium oder vergleichbare Qualifikation; auch Mitarbeiter-Support und MDM; Videoüberwachung/Perimeterschutz neu für dich",
+    "ad_url": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-15083-30-1808355-0-S",
+    "posted": "2026-12-17",
+    "note": "Per E-Mail, Telefon oder Post; Tel. +49 931 46552307",
+    "contact": "Frau Anna-Maria Winkler",
+    "email": "a-m.winkler@janus-sicherheit.de",
+    "apply": "email",
+    "link": "https://www.make-it-in-germany.com/en/working-in-germany/job-listings/job/job-15083-30-1808355-0-S",
+    "score": 75,
+    "match": [
+     "Skills: linux, docker, netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Österreich",
+    "city": "Kottingbrunn",
+    "company": "MAPLAN GmbH",
+    "title": "IT Systemadministrator (m/w/d)",
+    "type": "Job",
+    "fit": "Gut",
+    "german": "B1",
+    "why": "Windows-Server und -Clients, Backup und Recovery, Netzwerk und Sicherheit, ERP-Team unterstützen; nur Deutsch B1 verlangt; ab 4.000 € brutto",
+    "gaps": "Abgeschlossene IT-Ausbildung (Lehre, HTL, FH oder Uni) verlangt; auch 1st-Level-Support; Rot-Weiß-Rot-Karte nötig",
+    "ad_url": "https://www.karriere.at/jobs/10041035",
+    "posted": "2026-12-21",
+    "note": "Über „smart bewerben“ auf karriere.at: Lebenslauf, Foto, Zeugnisse. Mind. 4.000 € brutto/Monat",
+    "contact": "Frau Monika Kis-Contos",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.karriere.at/jobs/10041035",
+    "score": 78,
+    "match": [
+     "Skills: server, netzwerk, backup",
+     "Zielberuf"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Berlin",
+    "company": "KaDeWe GmbH",
+    "title": "Ausbildung zum Fachinformatiker (m/w/d) für Systemintegration",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Sehr gute Deutschkenntnisse",
+    "why": "FISI-Ausbildung ab August 2027 im KaDeWe; IT-Infrastruktur planen, installieren, integrieren; eigene Projekte",
+    "gaps": "Verlangt guten mittleren Schulabschluss oder Abitur (Anerkennung prüfen) und sehr gutes Deutsch; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=6e2b73a9394e2283",
+    "posted": "",
+    "note": "Mit Indeed bewerben (Lebenslauf)",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=6e2b73a9394e2283",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "jobs": [
    {
