@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arbeits Finder</title>
-<meta name="claude:search" content="A dark-themed daily job board for two job seekers: one heading toward DevOps and Linux administration, one a car mechatronics technician. Each day's new openings are split into apply-by-email and apply-online lists, with links, Gmail drafts, a document checklist per offer and a remote-jobs tab. Near-black layout with a lime accent, pill tabs and rounded job cards.">
+<meta name="claude:search" content="A dark-themed daily job board for two job seekers: one heading toward DevOps and Linux administration, one a car mechatronics technician. Each day's new openings are split into apply-by-email and apply-online lists, with links, Gmail drafts, a ready cover letter and full application PDF to download for every offer, a document checklist per offer and a remote-jobs tab. Near-black layout with a lime accent, pill tabs and rounded job cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -49,6 +49,11 @@ h2 i{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline
 .acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
 .go{background:var(--acc);color:#0d0d0d;border:0}
 .sec{border:1px solid var(--line);color:var(--ink);background:none}
+.dl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;padding:10px;border:1px dashed var(--line);border-radius:16px}
+.dl b{font-size:14px;color:var(--mute);font-weight:600;flex-basis:100%}
+.dl button{min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;font-size:15px}
+.dl .go{background:var(--acc);color:#0d0d0d}
+.dl small{color:var(--mute);font-size:13px;flex-basis:100%}
 .mail{font-size:14px;overflow-wrap:anywhere}
 details{font-size:15px;margin-top:4px;background:#111;border:1px solid var(--line);border-radius:14px;padding:8px 12px}summary{cursor:pointer;font-weight:700;min-height:32px;color:var(--acc)}
 details ul{margin:6px 0 0;padding-left:20px}
@@ -85,7 +90,7 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;p
 const T={de:{h1:'Jeden Tag <em>neue Jobs</em>, bereit zum Bewerben',day:'Tag',load:'Lade Stellen …',fail:'Daten konnten nicht geladen werden.',newj:'neue Stellen',mail:'per E-Mail',portal:'Online-Portal',good:'passen gut',open:'noch offen',
  secMail:'Per E-Mail',secPortal:'Online-Portal',hintPortal:'Link öffnen und dort bewerben. Lebenslauf und Anschreiben hochladen.',hintMailOwn:'Der Entwurf mit Anschreiben und PDF liegt schon in deinem Gmail. Öffnen, prüfen, senden.',
  hintMailBadr:'Anschreiben ist fertig: "E-Mail mit Text öffnen" drücken, Lebenslauf und Unterlagen (PDF) anhängen, senden. Liste der Unterlagen pro Stelle unten.',
- empty:'Heute nichts Neues in dieser Liste.',draft:'Entwurf in Gmail öffnen',mailText:'E-Mail mit Text öffnen',mailWrite:'E-Mail schreiben',copy:'Text kopieren',copied:'✓ Kopiert',nocopy:'Kopieren nicht möglich',apply:'Online bewerben',ad:'Anzeige',
+ empty:'Heute nichts Neues in dieser Liste.',draft:'Entwurf in Gmail öffnen',mailText:'E-Mail mit Text öffnen',mailWrite:'E-Mail schreiben',copy:'Text kopieren',copied:'✓ Kopiert',nocopy:'Kopieren nicht möglich',apply:'Online bewerben',ad:'Anzeige',dlH:'Deine Bewerbung für diese Stelle',dlFull:'Bewerbung herunterladen (PDF)',dlLetter:'Anschreiben',dlCv:'Lebenslauf',dlWait:'Wird erstellt …',dlOk:'✓ Gespeichert',dlNo:'Download hier nicht möglich. Öffne den Arbeits Finder in claude.ai im Browser.',dlFull1:'Anschreiben + Lebenslauf + Zeugnisse in einer Datei',
  to:'An: ',warn:'Achtung: ',lang:'Deutsch: ',contact:' · Kontakt: ',since:' · Online seit ',docs:'Unterlagen für diese Stelle',status:'Status',
  S:{'':'– Status –',saved:'Gemerkt',applied:'Beworben',interview:'Gespräch',rejected:'Absage',offer:'Zusage'},score:'Passt',
  mine:'Meine Bewerbungen und gemerkten Stellen',mineEmpty:'Noch nichts gemerkt oder beworben. Setze den Status bei einer Stelle.',hist:'Verlauf der Suche',histDay:'Tag',histJobs:'Stellen',
@@ -94,7 +99,7 @@ const T={de:{h1:'Jeden Tag <em>neue Jobs</em>, bereit zum Bewerben',day:'Tag',lo
  profH:'Profil',exp:'Erfahrung',skills:'Kenntnisse',langs:'Sprachen',search:'Suchprofil',titles:'Zielberufe',locs:'Orte',excl:'Ausgeschlossen',edu:'Ausbildung',acct:'Angemeldet mit deinem Claude-Konto. Abmelden oder Konto wechseln geht in Claude selbst.'},
 fr:{h1:'Chaque jour de <em>nouvelles offres</em>, prêtes à postuler',day:'Jour',load:'Chargement des offres …',fail:'Impossible de charger les données.',newj:'nouvelles offres',mail:'par e-mail',portal:'en ligne',good:'très adaptées',open:'à traiter',
  secMail:'Par e-mail',secPortal:'Candidature en ligne',hintPortal:'Ouvrir le lien et postuler sur le site. Joindre le CV.',hintMailOwn:'Le brouillon avec la lettre et le CV est déjà dans ton Gmail. Ouvrir, vérifier, envoyer.',hintMailBadr:'',
- empty:'Rien de nouveau dans cette liste aujourd\'hui.',draft:'Ouvrir le brouillon Gmail',mailText:'Ouvrir l\'e-mail avec le texte',mailWrite:'Écrire un e-mail',copy:'Copier le texte',copied:'✓ Copié',nocopy:'Copie impossible',apply:'Postuler en ligne',ad:'Annonce',
+ empty:'Rien de nouveau dans cette liste aujourd\'hui.',draft:'Ouvrir le brouillon Gmail',mailText:'Ouvrir l\'e-mail avec le texte',mailWrite:'Écrire un e-mail',copy:'Copier le texte',copied:'✓ Copié',nocopy:'Copie impossible',apply:'Postuler en ligne',ad:'Annonce',dlH:'Ta candidature pour cette offre',dlFull:'Télécharger la candidature (PDF)',dlLetter:'Lettre',dlCv:'CV',dlWait:'Création …',dlOk:'✓ Enregistré',dlNo:'Téléchargement impossible ici. Ouvre la page dans claude.ai dans un navigateur.',dlFull1:'Lettre + CV + certificats en un seul fichier',
  to:'À : ',warn:'Attention : ',lang:'Expérience : ',contact:' · Contact : ',since:' · Publiée ',docs:'Documents',status:'Statut',
  S:{'':'– Statut –',saved:'Sauvegardée',applied:'Postulé',interview:'Entretien',rejected:'Refus',offer:'Offre reçue'},score:'Score',
  mine:'Mes candidatures et offres sauvegardées',mineEmpty:'Rien encore. Choisis un statut sur une offre pour la retrouver ici.',hist:'Historique des recherches',histDay:'Jour',histJobs:'Offres',
@@ -104,13 +109,54 @@ fr:{h1:'Chaque jour de <em>nouvelles offres</em>, prêtes à postuler',day:'Jour
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const safe=u=>/^(https:|mailto:)/i.test(String(u||''))?u:'#';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return{}}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let cfg=null,L=T.de,days=[],remote=null,prof=null,tab=location.hash.slice(1),st={},db=null,uid=null;
+let cfg=null,L=T.de,days=[],remote=null,recap=null,prof=null,tab=location.hash.slice(1),st={},db=null,uid=null;
 const main=document.getElementById('main'),daySel=document.getElementById('day');
 const id=j=>(j.company+'|'+j.title).toLowerCase();
 const docId=k=>k.replace(/[^a-z0-9]+/g,'-').slice(0,120);
 const fitOrder={Gut:0,OK:1,Schwer:2};
 const local=()=>{const d=store.get('jobs-done'),s=store.get('jobs-status');for(const k in d)if(!s[k])s[k]={status:'applied'};return s};
 
+const SETS={de:['files/common/Lebenslauf_DE.pdf','files/common/Anlagen_DE.pdf'],en:['files/common/CV_EN.pdf','files/common/Anlagen_EN.pdf'],
+ fr:['files/common/CV_FR.pdf'],aus:['files/common/Lebenslauf_Ausbildung.pdf','files/common/Anlagen_Ausbildung.pdf'],
+ badr:['files/common/Badr_Lebenslauf.pdf','files/common/Badr_Unterlagen.pdf']};
+const CVNAME={de:'Lebenslauf_Mohamed_Ayat.pdf',en:'CV_Mohamed_Ayat.pdf',fr:'CV_Mohamed_Ayat.pdf',aus:'Lebenslauf_Mohamed_Ayat.pdf',badr:'Lebenslauf_Badr_Eddine_Hafdioui.pdf'};
+const okPath=p=>typeof p==='string'&&/^files\/[A-Za-z0-9_\/.-]+\.pdf$/.test(p)&&!p.includes('..');
+function filesOf(j){
+  let f=j.files;
+  if(!f){const k=id(j);for(const d of days){const m=d.jobs.find(x=>id(x)===k&&x.files);if(m){f=m.files;break}}}
+  return f&&SETS[f.set]?f:null;
+}
+function jobByKey(k){for(const d of days){const m=d.jobs.find(x=>id(x)===k);if(m)return m}
+  if(recap)for(const v of Object.values(recap)){if(Array.isArray(v)){const m=v.find(x=>x&&x.title&&id(x)===k);if(m)return m}else if(v&&typeof v==='object')for(const w of Object.values(v))if(Array.isArray(w)){const m=w.find(x=>x&&x.title&&id(x)===k);if(m)return m}}
+  return null}
+let pdfLib=null;
+function loadPdfLib(){return pdfLib||(pdfLib=new Promise((ok,no)=>{const sc=document.createElement('script');sc.src='https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js';sc.onload=()=>ok(window.PDFLib);sc.onerror=()=>{pdfLib=null;no(new Error('pdf-lib'))};document.head.appendChild(sc)}))}
+const getBuf=p=>fetch(p).then(r=>{if(!r.ok)throw new Error(p);return r.arrayBuffer()});
+async function download(btn){
+  const j=jobByKey(btn.dataset.k),f=j&&filesOf(j);if(!f)return;
+  const what=btn.dataset.dl,old=btn.textContent;btn.disabled=true;btn.textContent=L.dlWait;
+  try{
+    const dls=window.claude&&claude.use?await claude.use('downloads'):null;
+    if(!dls)throw{code:'unavailable'};
+    let data,name;
+    if(what==='letter'){if(!okPath(f.letter))return;data=new Blob([await getBuf(f.letter)]);name=(f.name||'Bewerbung.pdf').replace(/^(Bewerbung|Application|Candidature)/,f.lang==='fr'?'Lettre_de_motivation':f.lang==='en'?'Cover_letter':'Anschreiben')}
+    else if(what==='cv'){data=new Blob([await getBuf(SETS[f.set][0])]);name=CVNAME[f.set]}
+    else{
+      const parts=[...(okPath(f.letter)?[f.letter]:[]),...SETS[f.set]];
+      const [P,bufs]=await Promise.all([loadPdfLib(),Promise.all(parts.map(getBuf))]);
+      const out=await P.PDFDocument.create();
+      for(const b of bufs){const src=await P.PDFDocument.load(b,{ignoreEncryption:true});(await out.copyPages(src,src.getPageIndices())).forEach(pg=>out.addPage(pg))}
+      out.setTitle(name=f.name||'Bewerbung.pdf');
+      data=new Blob([await out.save()]);
+    }
+    await dls.save({filename:name,data});
+    btn.textContent=L.dlOk;setTimeout(()=>{btn.textContent=old},3000);
+  }catch(e){
+    btn.textContent=old;
+    if(e&&e.code==='declined'){}
+    else{const n=btn.closest('.dl').querySelector('small');if(n)n.textContent=e&&(e.code==='unavailable'||e.code==='host_unavailable'||e.code==='not_granted')?L.dlNo:(e&&e.message||String(e))}
+  }finally{btn.disabled=false}
+}
 function card(j,c,how){
   const s=(st[id(j)]||{}).status||'';
   let acts='';
@@ -125,6 +171,8 @@ function card(j,c,how){
   const docs=j.docs?`<details${c==='var(--red)'?' open':''}><summary>${L.docs}</summary><ul>${j.docs.map(d=>`<li>${esc(d)}</li>`).join('')}</ul></details>`:'';
   const sc=j.score!=null?`<span class="score" title="${esc((j.match||[]).join(' · '))}">${L.score} ${j.score}%</span>`:'';
   const exp=cfg.lang==='fr'?(j.years||'–'):(j.german||'–');
+  const f=filesOf(j);
+  const dl=f?`<div class="dl"><b>${L.dlH}</b><button class="go" data-dl="full" data-k="${esc(id(j))}">${L.dlFull}</button>${f.letter?`<button class="sec" data-dl="letter" data-k="${esc(id(j))}">${L.dlLetter}</button>`:''}<button class="sec" data-dl="cv" data-k="${esc(id(j))}">${L.dlCv}</button><small>${L.dlFull1}</small></div>`:'';
   return `<article class="job${s==='applied'||s==='rejected'?' done':''}" style="--c:${c}">
   <div>${sc}<span class="fit ${esc(j.fit)}">${esc(j.fit)}</span><span class="meta">${esc(j.type)} · ${esc(j.country)}, ${esc(j.city)}</span></div>
   <h3>${esc(j.title)}</h3><div class="co">${esc(j.company)}</div>
@@ -134,7 +182,7 @@ function card(j,c,how){
   <p class="meta">${L.lang}${esc(exp)}${j.contact?L.contact+esc(j.contact):''}${j.posted?L.since+esc(j.posted):''}${j.deadline?' · '+L.until+esc(j.deadline):''}</p>
   ${how==='email'?`<p class="mail">${L.to}${esc(j.email)}</p>`:''}
   ${j.note?`<p class="gap">${esc(j.note)}</p>`:''}
-  ${docs}<div class="acts">${acts}</div></article>`;
+  ${docs}${dl}<div class="acts">${acts}</div></article>`;
 }
 function section(title,hint,jobs,c,how){
   jobs=[...jobs].sort((a,b)=>(b.score??-1)-(a.score??-1)||(fitOrder[a.fit]??9)-(fitOrder[b.fit]??9));
@@ -182,6 +230,27 @@ function mineView(){
    (rows.length?`<table><tr><th>${L.col.job}</th><th>${L.col.st}</th><th>${L.col.date}</th></tr>${rows.map(({k,v,j})=>`<tr><td><b>${esc(j.title)}</b><br><span class="meta">${esc(j.company)}${j.city?' · '+esc(j.city):''}</span>${j.link?`<br><a href="${esc(safe(j.link))}" target="_blank" rel="noopener" style="color:var(--acc)">${L.ad}</a>`:''}</td><td><select class="st" aria-label="${L.status}" data-st="${esc(k)}">${Object.entries(L.S).map(([s,n])=>`<option value="${s}"${s===v.status?' selected':''}>${n}</option>`).join('')}</select></td><td class="meta">${esc((v.at||'').slice(0,10))}</td></tr>`).join('')}</table>`:`<p class="empty">${L.mineEmpty}</p>`)+
    `<h2 style="--c:var(--acc)"><i></i>${L.hist}</h2><table><tr><th>${L.histDay}</th><th>${L.histJobs}</th></tr>${days.map(d=>`<tr><td>${esc(d.date)}</td><td>${cfg.tabs.filter(t=>t.kind==='jobs').map(t=>esc(t.label)+': '+d.jobs.filter(j=>j.person===t.person).length).join(' · ')}</td></tr>`).join('')}</table>`;
 }
+function recapView(){
+  if(!recap)return `<p class="empty">${L.empty}</p>`;
+  const people=cfg.tabs.filter(t=>t.kind==='jobs');
+  const fr=cfg.lang==='fr',open=recap.jobs.filter(j=>!(st[id(j)]||{}).status),done=recap.jobs.length-open.length;
+  let h=`<div class="stats">
+   <div class="stat" style="--c:var(--acc)"><b>${open.length}</b><span>${fr?'à postuler aujourd\'hui':'heute bewerben'}</span></div>
+   <div class="stat" style="--c:var(--amber)"><b>${open.filter(j=>j.apply==='email').length}</b><span>${fr?'par e-mail':'per E-Mail'}</span></div>
+   <div class="stat" style="--c:var(--blue)"><b>${open.filter(j=>j.new).length}</b><span>${fr?'nouvelles cette semaine':'neu diese Woche'}</span></div>
+   <div class="stat" style="--c:var(--green)"><b>${open.filter(j=>j.fit==='Gut').length}</b><span>${L.good}</span></div>
+   <div class="stat" style="--c:var(--mute)"><b>${done}</b><span>${fr?'déjà traitées':'schon erledigt'}</span></div></div>
+   <p class="hint">${fr?`Toutes les offres de la semaine (${esc(recap.from)} – ${esc(recap.to)}) sans statut, plus les nouvelles trouvées par la recherche Chrome. Mets le statut « Postulé » après chaque candidature et l'offre disparaît d'ici.`:`Alle Online-Stellen vom ${esc(recap.from)} bis ${esc(recap.to)}, bei denen du noch keinen Status gesetzt hast, plus die neuen Funde der Wochensuche (Web und Chrome). Bei E-Mail-Stellen ist das Anschreiben fertig: „E-Mail mit Text öffnen“, Lebenslauf und Unterlagen anhängen, senden. Setz nach dem Bewerben den Status auf „Beworben“, dann verschwindet die Stelle hier.`}</p>`;
+  for(const t of people){
+    const js=open.filter(j=>j.person===t.person);if(!js.length&&!recap.jobs.some(j=>j.person===t.person))continue;
+    const srt=a=>[...a].sort((x,y)=>(fitOrder[x.fit]??9)-(fitOrder[y.fit]??9)||(y.score??-1)-(x.score??-1));
+    const em=srt(js.filter(j=>j.apply==='email')),nw=srt(js.filter(j=>j.new&&j.apply!=='email')),old=srt(js.filter(j=>!j.new&&j.apply!=='email'));
+    h+=`<h2 style="--c:var(--amber)"><i></i>${esc(t.label)} – ${fr?'par e-mail':'per E-Mail'} (${em.length})</h2><p class="hint">${fr?'Lettre prête: ouvrir l\'e-mail avec le texte, joindre CV et documents, envoyer.':'Anschreiben ist fertig: „E-Mail mit Text öffnen“, Lebenslauf und Unterlagen (PDF) anhängen, senden.'}</p>`+(em.length?`<div class="list">${em.map(j=>card(j,'var(--amber)','email')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – ${fr?'nouvelles en ligne':'neu, online bewerben'} (${nw.length})</h2>`+(nw.length?`<div class="list">${nw.map(j=>card(j,'var(--amber)',j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+    h+=`<h2 style="--c:${t.color}"><i></i>${esc(t.label)} – ${fr?'encore ouvertes de la semaine':'noch offen aus der Woche'} (${old.length})</h2>`+(old.length?`<div class="list">${old.map(j=>card(j,j.apply==='email'?'var(--amber)':t.color,j.apply==='email'?'email':'portal')).join('')}</div>`:`<p class="empty">${L.empty}</p>`);
+  }
+  return h;
+}
 function profView(){
   if(!prof)return'';
   const list=a=>`<div class="tags">${(a||[]).map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
@@ -209,7 +278,7 @@ function render(){
   const t=cfg.tabs.find(x=>x.key===tab)||cfg.tabs[0];tab=t.key;
   for(const b of document.querySelectorAll('#tabs button'))b.setAttribute('aria-selected',b.dataset.t===tab);
   daySel.parentElement.style.visibility=t.kind==='jobs'?'visible':'hidden';
-  main.innerHTML=t.kind==='jobs'?person(t):t.kind==='remote'?remoteView():t.kind==='mine'?mineView():profView();
+  main.innerHTML=t.kind==='jobs'?person(t):t.kind==='remote'?remoteView():t.kind==='mine'?mineView():t.kind==='recap'?recapView():profView();
 }
 async function setStatus(k,v){
   const all=days.flatMap(d=>d.jobs),j=all.find(x=>id(x)===k)||st[k]||{};
@@ -237,8 +306,9 @@ async function connect(){
 daySel.addEventListener('change',render);
 addEventListener('hashchange',()=>{tab=location.hash.slice(1);render()});
 main.addEventListener('change',e=>{const s=e.target.closest('[data-st]');if(s)setStatus(s.dataset.st,s.value)});
+main.addEventListener('click',e=>{const b=e.target.closest('[data-dl]');if(b)download(b)});
 main.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(!c)return;const d=days.find(x=>x.date===daySel.value),j=d&&d.jobs.find(x=>id(x)===c.dataset.copy);if(j)navigator.clipboard.writeText(j.subject+'\n\n'+j.body).then(()=>{c.textContent=L.copied},()=>{c.textContent=L.nocopy})});
-Promise.all([fetch('data/config.json').then(r=>r.json()),fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null),fetch('data/profile.json').then(r=>r.json()).catch(()=>null)]).then(([c,d,r,p])=>{
+Promise.all([fetch('data/config.json').then(r=>r.json()),fetch('data/jobs.json').then(r=>r.json()),fetch('data/remote.json').then(r=>r.json()).catch(()=>null),fetch('data/profile.json').then(r=>r.json()).catch(()=>null),fetch('data/recap.json').then(r=>r.json()).catch(()=>null)]).then(([c,d,r,p,rc])=>{recap=rc;
   cfg=c;L=T[c.lang]||T.de;document.documentElement.lang=c.lang;days=d;remote=r;prof=p;st=local();
   document.getElementById('h1').innerHTML=L.h1;document.getElementById('subt').textContent=c.subtitle;document.getElementById('daylbl').textContent=L.day;
   document.getElementById('foot').textContent=L.privOff;
