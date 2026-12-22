@@ -1,5 +1,158 @@
 [
  {
+  "date": "2026-12-22",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Bremen",
+    "company": "xax",
+    "title": "Ausbildung zum Fachinformatiker (m/w/d) für Systemintegration – Start 2027 oder Ausbildungswechsel",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Sehr gutes Deutsch",
+    "why": "FISI-Ausbildung ab 01.08.2027 (Einstieg auch früher möglich); Bewerbung direkt per E-Mail an die Personalabteilung",
+    "gaps": "Verlangt sehr gute Mittlere Reife oder Fachhochschulreife (Bac anerkennen lassen) und sehr gutes Deutsch; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=0a0da5606f4a7c07",
+    "posted": "",
+    "note": "E-Mail an karriere@xax.de, z. Hd. Frau Sarah Jankowski (HR)",
+    "contact": "Frau Sarah Jankowski",
+    "email": "karriere@xax.de",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=0a0da5606f4a7c07",
+    "score": 76,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Osnabrück",
+    "company": "Dr. Klein, Dr. Mönstermann + Partner mbB (KMP / HLB)",
+    "title": "Auszubildender Fachinformatiker für Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung 2027 bei einer Wirtschaftsprüfungs- und Steuerberatungsgesellschaft; Realschulabschluss oder Abitur reicht, IT-Schwerpunkt erwünscht aber kein Muss",
+    "gaps": "Bac anerkennen lassen; Deutschniveau nicht genannt (B1, B2-Prüfung am 02.02.2027); Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=d33003341b62d1f9",
+    "posted": "",
+    "note": "E-Mail an karriere@kmp-gruppe.de; Kontakt Frau Alexandra Geßner / Frau Valentina Houchangnia",
+    "contact": "Frau Alexandra Geßner",
+    "email": "karriere@kmp-gruppe.de",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=d33003341b62d1f9",
+    "score": 76,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Bremen",
+    "company": "datenschutz nord GmbH",
+    "title": "Ausbildung zum Fachinformatiker (m/w/d) – Systemintegration",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Gutes Deutsch",
+    "why": "FISI-Ausbildung ab 01.08.2027; Abitur bevorzugt aber keine Pflicht, Vorerfahrung willkommen; Netzwerke und IT-Sicherheit",
+    "gaps": "Bewerbung nur über das Portal (keine E-Mail); Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=cbd4a03e2641a782",
+    "posted": "",
+    "note": "Über 'Weiter zur Bewerbung' bewerben; Kontakt Frau Etje Holsten (Personal)",
+    "contact": "Frau Etje Holsten",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=cbd4a03e2641a782",
+    "score": 69,
+    "match": [
+     "Skills: netzwerk",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Jülich",
+    "company": "Forschungszentrum Jülich",
+    "title": "Ausbildung Fachinformatiker:in für Systemintegration – Ausbildungsbeginn 2027 (w/m/d)",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "Großes Forschungszentrum, FISI-Ausbildung 2027; offen bis zur Besetzung",
+    "gaps": "Nur Online-Bewerbung (E-Mail ausdrücklich nicht möglich); Anforderungen auf der Seite nicht genannt; Anzeige zuletzt geändert am 15.10.2026",
+    "ad_url": "https://www.fz-juelich.de/de/karriere/stellenangebote/2026A-0710",
+    "posted": "",
+    "note": "Über 'Jetzt bewerben' im Karriereportal, Kennziffer 2026A-0710",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.fz-juelich.de/de/karriere/stellenangebote/2026A-0710",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Remote (Europa)",
+    "city": "Remote",
+    "company": "OpenVPN Inc.",
+    "title": "Junior DevOps Engineer",
+    "type": "Job",
+    "fit": "Schwer",
+    "german": "Englisch",
+    "why": "Echte Junior-Stelle, voll remote; 1–2 Jahre Erfahrung, Docker und Python/Bash-Skripte passen zu seiner Arbeit",
+    "gaps": "Verlangt CI/CD, Cloud (AWS/GCP/Azure) und Terraform – bei ihm nur Weiterbildung; Länderliste (ca. 40 Länder, v. a. Osteuropa) – unklar, ob Marokko dabei ist; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://careers.openvpn.net/o/junior-devops-engineer",
+    "posted": "",
+    "note": "Online bewerben; vorher prüfen, ob Marokko in der Länderliste steht",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://careers.openvpn.net/o/junior-devops-engineer",
+    "score": 66,
+    "match": [
+     "Skills: docker, python, cloud, azure",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "city": "Karlsruhe",
+    "company": "S&G Gruppe",
+    "title": "Ausbildung Kfz-Mechatroniker (m/w/d) – Fachrichtung Nutzfahrzeugtechnik",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "why": "Nutzfahrzeugtechnik bei einem großen Mercedes-Benz-Partner; Start 01.09.2027, Bewerbung laufend; Hauptschulabschluss reicht",
+    "gaps": "Bewerbung nur über sug.de/ausbildung (keine E-Mail); Bac anerkennen lassen",
+    "ad_url": "https://www.ausbildung.de/stellen/ausbildung-kfz-mechatroniker-m-w-d-fachrichtung-nutzfahrzeugtechnik-bei-s-g-gruppe-in-karlsruhe-aae93215-ca0c-4f88-a566-ff04923aa019/",
+    "posted": "",
+    "note": "Über sug.de/ausbildung bewerben; Kontakt Frau Jasmin Seibel (Bewerbermanagement)",
+    "contact": "Frau Jasmin Seibel",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.sug.de/ausbildung",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an S&G Gruppe",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "jobs": [
    {
