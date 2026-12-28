@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-28",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Plochingen",
+    "company": "CeramTec GmbH",
+    "title": "Ausbildung zum Fachinformatiker (w/m/d) Systemintegration 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab September 2027 bei einem internationalen Industrieunternehmen; Mittlere Reife reicht, Englisch gefragt",
+    "gaps": "Bewerbung nur über Indeed (keine E-Mail); Reisebereitschaft und Führerschein erwünscht; Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=35ad7ef29aefd639",
+    "posted": "",
+    "note": "Mit Indeed bewerben: kurzes Anschreiben, Lebenslauf, letzte zwei Zeugnisse",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=35ad7ef29aefd639",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "city": "Neu-Ulm",
+    "company": "Daimler Truck AG – Nutzfahrzeugzentrum Mercedes-Benz Neu-Ulm",
+    "title": "Ausbildung zum Kraftfahrzeugmechatroniker (m/w/d) für Nutzfahrzeugtechnik – Neu-Ulm 2027",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "why": "Mercedes-Benz Nutzfahrzeuge – passt genau zu seinem Praktikum bei Auto Nejma (XENTRY, DPF) und ALSA Bus; Start 01.09.2027",
+    "gaps": "Bewerbung nur über das Daimler-Truck-Portal; Anzeige seit Juli online, kein Bewerbungsschluss genannt; Bac anerkennen lassen",
+    "ad_url": "https://studyflix.de/ausbildung/angebote/451164?l=798716",
+    "posted": "01.07.2026",
+    "note": "Über jobsearch.daimlertruck.com (Stelle 423703) bewerben: Anschreiben, Lebenslauf, letzte zwei Zeugnisse",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://jobsearch.daimlertruck.com/index.php?ac=jobad&id=423703",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Daimler Truck AG – Nutzfahrzeugzentrum Mercedes-Benz Neu-Ulm",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "jobs": [
    {

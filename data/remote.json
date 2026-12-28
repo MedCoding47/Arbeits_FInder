@@ -1,7 +1,20 @@
 {
- "date": "2026-12-14",
- "note": "Remote junior DevOps jobs open to Morocco are still rare. Checked Himalayas on 14 Dec: the Linux roles open to Morocco are mid/senior or already closed (Canonical Associate Linux Support closed 19 Nov; SecurityBridge needs 3+ years).",
+ "date": "2026-12-28",
+ "note": "Checked Himalayas on 28 Dec: open-to-Morocco Linux roles are almost all mid/senior at Canonical; Canonical's Associate Linux Support Engineer had an apply-before date of 19 Nov. Remote junior roles found in the week search are in the job lists (CloudLinux, OpenVPN).",
  "offers": [
+  {
+   "title": "Unified Support Engineer",
+   "company": "CloudLinux",
+   "where": "Remote worldwide",
+   "type": "Job",
+   "fit": "OK",
+   "pay": "",
+   "why": "Linux server troubleshooting, no visa needed",
+   "gaps": "Hosting panels (cPanel/Plesk) and 24/7 shifts",
+   "link": "https://www.linkedin.com/jobs/view/4504268424/",
+   "posted": "2026-12-26",
+   "deadline": ""
+  },
   {
    "title": "Linux Ubuntu 24.04 Specialist – AI Trainer",
    "company": "Mercor",
