@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-29",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Saudi-Arabien",
+    "city": "Riyadh",
+    "company": "CloudTech",
+    "title": "System Administrator",
+    "type": "Job",
+    "fit": "OK",
+    "german": "Englisch",
+    "why": "Windows Server, Linux, Active Directory, GPO, DNS, Microsoft 365, Backup – fast alles aus seiner täglichen Arbeit; keine Mindestjahre genannt",
+    "gaps": "Widerspruch in der Anzeige: 'Any Nationality' aber auch 'Saudi national' – vorher klären; Exchange und ManageEngine fehlen; Bewerbung nur mit GulfTalent-Konto",
+    "ad_url": "https://www.gulftalent.com/saudi-arabia/jobs/system-administrator-663058",
+    "posted": "02.12.2026",
+    "note": "Über GulfTalent bewerben (Konto anlegen); zuerst klären, ob Ausländer genommen werden",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://www.gulftalent.com/saudi-arabia/jobs/system-administrator-663058",
+    "score": 85,
+    "match": [
+     "Skills: linux, windows server, active directory, server, backup",
+     "Zielberuf",
+     "Ort passt"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "jobs": [
    {
