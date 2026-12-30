@@ -1,5 +1,112 @@
 [
  {
+  "date": "2026-12-30",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Nürnberg",
+    "company": "SanData IT-Gruppe",
+    "title": "Ausbildung zum Fachinformatiker Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.09.2027 bei einem IT-Systemhaus; Mittlere Reife oder Fachabitur reicht, IT-Praktikum gern gesehen – seine Berufserfahrung ist ein Plus",
+    "gaps": "Bewerbung nur über Indeed (keine E-Mail); Führerschein erwünscht; Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=9027df6d46c7b946",
+    "posted": "",
+    "note": "Mit Indeed bewerben; Ansprechpartner Lukas Mateja (Tel. +49 911 9523198)",
+    "contact": "Lukas Mateja",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=9027df6d46c7b946",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "city": "Nauen",
+    "company": "Daimler Truck AG Nauen",
+    "title": "Ausbildung zum Kraftfahrzeugmechatroniker (m/w/d) für Nutzfahrzeugtechnik – Nauen 2027",
+    "why": "Mercedes-Benz Nutzfahrzeuge – passt genau zu seinem Praktikum bei Auto Nejma (XENTRY, DPF) und ALSA Bus; Start 01.09.2027, nahe Berlin",
+    "gaps": "Bewerbung nur über das Daimler-Truck-Portal; kein Bewerbungsschluss genannt; Bac anerkennen lassen",
+    "ad_url": "https://studyflix.de/ausbildung/angebote/451164?l=798718",
+    "posted": "",
+    "note": "Über jobsearch.daimlertruck.com (Stelle 423675) bewerben: Anschreiben, Lebenslauf, letzte zwei Zeugnisse",
+    "link": "https://jobsearch.daimlertruck.com/index.php?ac=jobad&id=423675",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Daimler Truck AG Nauen",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "city": "Mannheim",
+    "company": "Daimler Truck AG Mannheim",
+    "title": "Ausbildung zum Kraftfahrzeugmechatroniker (m/w/d) für Nutzfahrzeugtechnik – Mannheim 2027",
+    "why": "Mercedes-Benz Nutzfahrzeuge – passt genau zu seinem Praktikum bei Auto Nejma (XENTRY, DPF) und ALSA Bus; Start 06.09.2027",
+    "gaps": "Bewerbung nur über das Daimler-Truck-Portal; kein Bewerbungsschluss genannt; Bac anerkennen lassen",
+    "ad_url": "https://www.ausbildung.de/stellen/ausbildung-zum-kraftfahrzeugmechatroniker-m-w-d-fuer-nutzfahrzeugtechnik-daimler-truck-ag-nutzfahrzeugzentrum-mercedes-benz-mannheim-ausbildungsbeginn-6-9-2027-bei-daimler-truck-ag-in-mannheim-e07de667-d760-44c6-b9d6-60b68860ac49/",
+    "posted": "",
+    "note": "Über die Anzeige zum Daimler-Truck-Portal (jobsearch.daimlertruck.com) bewerben",
+    "link": "https://www.ausbildung.de/stellen/ausbildung-zum-kraftfahrzeugmechatroniker-m-w-d-fuer-nutzfahrzeugtechnik-daimler-truck-ag-nutzfahrzeugzentrum-mercedes-benz-mannheim-ausbildungsbeginn-6-9-2027-bei-daimler-truck-ag-in-mannheim-e07de667-d760-44c6-b9d6-60b68860ac49/",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Daimler Truck AG Mannheim",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   },
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "city": "Hannover",
+    "company": "Daimler Truck AG Hannover",
+    "title": "Ausbildung zum Kraftfahrzeugmechatroniker (m/w/d) für Nutzfahrzeugtechnik – Hannover 2027",
+    "why": "Mercedes-Benz Nutzfahrzeuge – passt genau zu seinem Praktikum bei Auto Nejma (XENTRY, DPF) und ALSA Bus; Start 02.08.2027",
+    "gaps": "Bewerbung nur über das Daimler-Truck-Portal; kein Bewerbungsschluss genannt; Bac anerkennen lassen",
+    "ad_url": "https://www.ausbildung.de/stellen/ausbildung-zum-kraftfahrzeugmechatroniker-m-w-d-fuer-nutzfahrzeugtechnik-daimler-truck-ag-nutzfahrzeugzentrum-mercedes-benz-ausbildungsbeginn-2-8-2027-bei-daimler-truck-ag-in-hannover-fc59cb13-f551-4e76-bed0-94d38b06eaf8/",
+    "posted": "",
+    "note": "Über die Anzeige zum Daimler-Truck-Portal (jobsearch.daimlertruck.com) bewerben",
+    "link": "https://www.ausbildung.de/stellen/ausbildung-zum-kraftfahrzeugmechatroniker-m-w-d-fuer-nutzfahrzeugtechnik-daimler-truck-ag-nutzfahrzeugzentrum-mercedes-benz-ausbildungsbeginn-2-8-2027-bei-daimler-truck-ag-in-hannover-fc59cb13-f551-4e76-bed0-94d38b06eaf8/",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Daimler Truck AG Hannover",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "jobs": [
    {
