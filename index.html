@@ -117,9 +117,9 @@ const fitOrder={Gut:0,OK:1,Schwer:2};
 const local=()=>{const d=store.get('jobs-done'),s=store.get('jobs-status');for(const k in d)if(!s[k])s[k]={status:'applied'};return s};
 
 const SETS={de:['files/common/Lebenslauf_DE.pdf','files/common/Anlagen_DE.pdf'],en:['files/common/CV_EN.pdf','files/common/Anlagen_EN.pdf'],
- fr:['files/common/CV_FR.pdf'],de2:['files/common/Lebenslauf_DE_v2.pdf','files/common/Anlagen_DE_v2.pdf'],en2:['files/common/CV_EN_v2.pdf','files/common/Anlagen_EN_v2.pdf'],fr2:['files/common/CV_FR_v2.pdf'],aus:['files/common/Lebenslauf_Ausbildung.pdf','files/common/Anlagen_Ausbildung.pdf'],
+ fr:['files/common/CV_FR.pdf'],de2:['files/common/Lebenslauf_DE_v2.pdf','files/common/Anlagen_DE_v2.pdf'],en2:['files/common/CV_EN_v2.pdf','files/common/Anlagen_EN_v2.pdf'],fr2:['files/common/CV_FR_v2.pdf'],aus2:['files/common/Lebenslauf_DE_v2.pdf','files/common/Anlagen_DE_v2.pdf','files/common/Visum_Ausbildung.pdf'],aus:['files/common/Lebenslauf_Ausbildung.pdf','files/common/Anlagen_Ausbildung.pdf'],
  badr:['files/common/Badr_Lebenslauf.pdf','files/common/Badr_Unterlagen.pdf']};
-const CVNAME={de:'Lebenslauf_Mohamed_Ayat.pdf',en:'CV_Mohamed_Ayat.pdf',fr:'CV_Mohamed_Ayat.pdf',de2:'Lebenslauf_Mohamed_Ayat.pdf',en2:'CV_Mohamed_Ayat.pdf',fr2:'CV_Mohamed_Ayat.pdf',aus:'Lebenslauf_Mohamed_Ayat.pdf',badr:'Lebenslauf_Badr_Eddine_Hafdioui.pdf'};
+const CVNAME={de:'Lebenslauf_Mohamed_Ayat.pdf',en:'CV_Mohamed_Ayat.pdf',fr:'CV_Mohamed_Ayat.pdf',de2:'Lebenslauf_Mohamed_Ayat.pdf',en2:'CV_Mohamed_Ayat.pdf',fr2:'CV_Mohamed_Ayat.pdf',aus2:'Lebenslauf_Mohamed_Ayat.pdf',aus:'Lebenslauf_Mohamed_Ayat.pdf',badr:'Lebenslauf_Badr_Eddine_Hafdioui.pdf'};
 const okPath=p=>typeof p==='string'&&/^files\/[A-Za-z0-9_\/.-]+\.pdf$/.test(p)&&!p.includes('..');
 function filesOf(j){
   let f=j.files;
