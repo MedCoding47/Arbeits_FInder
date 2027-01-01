@@ -5,6 +5,11 @@
  "subtitle": "Für Mohamed (Server, DevOps, Cloud) und Badr (Kfz-Mechatroniker). Deutschland, Luxemburg, Österreich, Schweiz, Tschechien, Marokko, Golf. Kein Helpdesk.",
  "tabs": [
   {
+   "key": "recap",
+   "label": "Recap der Woche",
+   "kind": "recap"
+  },
+  {
    "key": "mohamed",
    "label": "Mohamed",
    "person": "Mohamed",
