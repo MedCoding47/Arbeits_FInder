@@ -1,5 +1,226 @@
 [
  {
+  "date": "2027-01-01",
+  "jobs": [
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Ellwangen",
+    "company": "Bauhammer Informationstechnik GmbH",
+    "title": "Ausbildung Fachinformatiker – Systemintegration (m/w/d) zum 1.9.2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.09.2027 in einem IT-Systemhaus; Mittlere Reife reicht; Bewerbung per E-Mail",
+    "gaps": "Gute Noten in Mathe/Physik verlangt; Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=ea2b3ab980faf773",
+    "posted": "",
+    "note": "Per E-Mail an bewerbung@bit-ellwangen.de (z. Hd. Wolfgang Bauhammer) – Entwurf in Gmail",
+    "contact": "Wolfgang Bauhammer",
+    "email": "bewerbung@bit-ellwangen.de",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=ea2b3ab980faf773",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Pforzheim",
+    "company": "THOST Projektmanagement GmbH",
+    "title": "Ausbildung Fachinformatiker*in (m/w/d) für Systemintegration ab 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.09.2027; gutes Englisch gefragt (hat er); Bewerbung per E-Mail",
+    "gaps": "Abitur/BK verlangt – Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=37a5075b01e76bd9",
+    "posted": "",
+    "note": "Per E-Mail an karriere@thost.de – Entwurf in Gmail",
+    "contact": "",
+    "email": "karriere@thost.de",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=37a5075b01e76bd9",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Lichtenfels",
+    "company": "Analyticon Biotechnologies GmbH",
+    "title": "Ausbildung als Fachinformatiker, Fachrichtung Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.08.2027 in der Medizintechnik; Realschulabschluss oder Fachabitur reicht; Bewerbung per E-Mail",
+    "gaps": "Gute Noten in Mathe, Deutsch, Englisch verlangt; Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=426dbc029123116e",
+    "posted": "",
+    "note": "Per E-Mail an human.resources@analyticon-diagnostics.com – Entwurf in Gmail",
+    "contact": "Lisa-Marie Küstner",
+    "email": "human.resources@analyticon-diagnostics.com",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=426dbc029123116e",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Neuss",
+    "company": "Silesia Gerhard Hanke GmbH & Co. KG",
+    "title": "Ausbildung zum Fachinformatiker Fachrichtung Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.08.2027 bei einem Industrieunternehmen",
+    "gaps": "Fachhochschulreife oder Abitur verlangt; nur Personio-Portal; Bac anerkennen lassen",
+    "ad_url": "https://silesia.jobs.personio.de/job/2905780",
+    "posted": "",
+    "note": "Über Personio bewerben: https://silesia.jobs.personio.de/job/2905780/apply",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://silesia.jobs.personio.de/job/2905780",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Oberhaching",
+    "company": "MONTANA Energie-Handel GmbH & Co. KG",
+    "title": "Ausbildung Fachinformatiker (m/w/d) Systemintegration / September 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.09.2027 bei einem Energiehändler bei München; Mittlere Reife reicht",
+    "gaps": "Nur Online-Bewerbung (Indeed/Portal); Verfügbarkeit angeben; Bac anerkennen lassen",
+    "ad_url": "https://de.indeed.com/viewjob?jk=078de45044c42411",
+    "posted": "",
+    "note": "Mit Indeed bewerben, Starttermin/Verfügbarkeit nennen",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=078de45044c42411",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Cloppenburg",
+    "company": "Ostendorf Büro- und IT-Systeme GmbH & Co. KG",
+    "title": "Ausbildung Fachinformatiker/-in für Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.08.2027 in einem IT-Systemhaus; Bewerbung nur mit Name und E-Mail möglich, Lebenslauf später",
+    "gaps": "Bac anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=3766f9d2e215bae1",
+    "posted": "",
+    "note": "Über 'Jetzt bewerben' auf Indeed; Fragen an Luca Sliwinski (Technische Leitung)",
+    "contact": "Luca Sliwinski",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=3766f9d2e215bae1",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Baden-Baden",
+    "company": "b.e.imaging GmbH",
+    "title": "Ausbildungsplatz Fachinformatiker (w/m/d) Systemintegration 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.09.2027 (bender gruppe, Familienunternehmen); Realschulabschluss reicht",
+    "gaps": "Nur über Indeed; Bac anerkennen lassen",
+    "ad_url": "https://de.indeed.com/viewjob?jk=5d59926e09de7da4",
+    "posted": "",
+    "note": "Mit Indeed bewerben; Ansprechpartnerin Lena Merkel (HR)",
+    "contact": "Lena Merkel",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=5d59926e09de7da4",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Melsdorf",
+    "company": "REMONDIS GmbH & Co. KG, Region Nord",
+    "title": "Ausbildung zum Fachinformatiker – Fachrichtung Systemintegration (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI-Ausbildung ab 01.08.2027 bei großem Konzern (Stellen-Nr. 184639)",
+    "gaps": "Abitur oder Fachabitur verlangt; nur Portal remondis-karriere.de; Bac anerkennen lassen",
+    "ad_url": "https://de.indeed.com/viewjob?jk=bd674cd3266efa41",
+    "posted": "",
+    "note": "Über remondis-karriere.de, Stellen-Nr. 184639",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=bd674cd3266efa41",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   },
+   {
+    "person": "Mohamed",
+    "country": "Deutschland",
+    "city": "Lünen",
+    "company": "REMONDIS IT Services GmbH",
+    "title": "Ausbildung zum Fachinformatiker – Systemintegration, Schwerpunkt Applikationsbetrieb (m/w/d)",
+    "type": "Ausbildung",
+    "fit": "OK",
+    "german": "Nicht angegeben",
+    "why": "FISI mit Schwerpunkt Applikationsbetrieb – passt genau zu seiner Arbeit (Anwendungen bereitstellen und betreiben); Job-Nr. 183096",
+    "gaps": "Fachhochschulreife oder Abitur verlangt; Start nicht genannt; nur Portal; Bac anerkennen lassen",
+    "ad_url": "https://de.indeed.com/viewjob?jk=3c3f24de87652de6",
+    "posted": "",
+    "note": "Über remondis-it.de oder Indeed, Job-Nr. 183096",
+    "contact": "",
+    "email": "",
+    "apply": "portal",
+    "link": "https://de.indeed.com/viewjob?jk=3c3f24de87652de6",
+    "score": 64,
+    "match": [
+     "Zielberuf",
+     "Ort passt"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "jobs": [
    {
