@@ -1,5 +1,36 @@
 [
  {
+  "date": "2027-01-02",
+  "jobs": [
+   {
+    "person": "Badr",
+    "country": "Deutschland",
+    "city": "Bargeshagen",
+    "company": "Nutzfahrzeuge Bargeshagen GmbH",
+    "title": "Ausbildung Kfz-Mechatroniker für Nutzfahrzeuge (m/w/d) 2027",
+    "type": "Ausbildung",
+    "fit": "Gut",
+    "german": "Nicht angegeben",
+    "why": "Nutzfahrzeug-Ausbildung ab 01.08.2027 – passt zu seinem Praktikum bei Auto Nejma (Lkw, Busse, XENTRY) und ALSA Bus; Mittlere Reife reicht; Bewerbung per E-Mail",
+    "gaps": "Bac/Techniker-Diplom anerkennen lassen; Datum der Anzeige nicht sichtbar",
+    "ad_url": "https://de.indeed.com/viewjob?jk=f89ebff94e02b6c7",
+    "posted": "",
+    "note": "Per E-Mail an bewerbung@nf-bargeshagen.de (z. Hd. Frau Bittins) – Entwurf in Badrs Gmail",
+    "contact": "Frau Bittins",
+    "email": "bewerbung@nf-bargeshagen.de",
+    "apply": "email",
+    "link": "https://de.indeed.com/viewjob?jk=f89ebff94e02b6c7",
+    "docs": [
+     "Lebenslauf auf Deutsch mit Foto",
+     "Anschreiben an Nutzfahrzeuge Bargeshagen GmbH",
+     "Schulabschluss (Bac) + beglaubigte deutsche Übersetzung",
+     "Deutsch-Zertifikat (mind. B1, für das Visum nötig)",
+     "Praktikums- oder Arbeitsnachweise (Werkstatt)"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "jobs": [
    {
